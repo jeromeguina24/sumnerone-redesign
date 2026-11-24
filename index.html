@@ -635,6 +635,7 @@ main section{scroll-margin-top:90px}
 .pd-bridge{margin-top:20px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:20px 24px;border-left:4px solid var(--cyan);border-radius:12px;background:var(--chip-bg)}
 .pd-bridge p{margin:0;font-size:16.5px;color:var(--heading)}
 .pd-bridge a{text-transform:none;letter-spacing:0;font-size:15px}
+.sh-bridge-links{display:flex;flex-wrap:wrap;gap:8px 22px}
 .pd-filter{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
 .pd-filter button{font-family:var(--ui);font-weight:600;font-size:14.5px;min-height:42px;padding:0 18px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--text)}
 .pd-filter button[aria-pressed="true"]{background:var(--btn-bg);border-color:var(--btn-bg);color:var(--btn-text)}
@@ -712,6 +713,76 @@ main section{scroll-margin-top:90px}
 }
 @media (max-width:640px){.pd-hgrid,.pd-secgrid,.pd-capgrid{grid-template-columns:1fr}.pd-hc{min-height:0}.pd-hero .hero-ctas .btn,.pd-dark-ctas .btn{width:100%;justify-content:center}}
 @media (prefers-reduced-motion:reduce){.pd-dev,.pd-dev .pc-illo{transition:none}}
+
+/* ---------- Workplace Print Plans page ---------- */
+.wp-lead2{margin:14px 0 28px;font-family:var(--ui);font-weight:600;font-size:18px;color:var(--heading)}
+.wp-ways ul{list-style:none;margin:0;padding:0}
+.wp-ways a{display:flex;align-items:center;gap:8px;padding:16px 2px;border-top:1px solid var(--hair);font-family:var(--ui);font-size:17px;color:#DCEBF4}
+.wp-ways a b{color:#7FDCF5;margin-right:2px}
+.wp-ways a svg{margin-left:auto;opacity:.6;transition:transform .15s,opacity .15s}
+.wp-ways a:hover svg{opacity:1;transform:translateX(3px)}
+.wp-fit{scroll-margin-top:calc(150px + env(safe-area-inset-top,0px))}
+.wp-quote{margin:4px 0 14px;font-family:var(--display);font-size:23px;line-height:1.3;color:var(--heading)}
+.wp-fitline{margin:auto 0 20px;padding-top:16px;border-top:1px solid var(--line);font-family:var(--ui);font-weight:600;font-size:15px;color:var(--accent)}
+.wp-btn{gap:10px;align-self:flex-start}
+.wp-gap{margin-top:22px}
+.wp-grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.wp-diff,.wp-next{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:26px}
+.wp-diff h3,.wp-next h3{margin:8px 0 8px;font-family:var(--ui);font-size:20px;line-height:1.3;color:var(--heading)}
+.wp-diff p:not(.pd-label),.wp-next p{margin:0;color:var(--muted);font-size:15.5px;line-height:1.6}
+.wp-next p{margin-bottom:22px}
+.wp-next .wp-btn{margin-top:auto}
+.wp-bar-text{margin:0;font-size:16.5px;line-height:1.55;color:var(--heading);max-width:70ch}
+.wp-table{min-width:760px}
+.wp-table th[scope="row"]{white-space:normal;width:22%}
+.wp-table td{color:var(--text);font-size:15.5px;line-height:1.5}
+.wp-table .wp-hl{background:var(--chip-bg)}
+.wp-table thead .wp-hl{color:var(--chip-text)}
+.wp-ctas{justify-content:flex-start;margin-top:24px;gap:12px}
+.wp-ctas .btn{gap:10px}
+.wp-gov{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start;scroll-margin-top:calc(150px + env(safe-area-inset-top,0px))}
+.wp-gov h2{font-size:clamp(36px,4.2vw,58px);color:var(--heading)}
+.wp-gov .pd-intro{margin-top:16px}
+.wp-review{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px;box-shadow:var(--shadow)}
+.wp-review h3{margin:8px 0 18px;font-family:var(--ui);font-size:23px;color:var(--heading)}
+.wp-review-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.wp-review-grid div{background:var(--surface-2);border-radius:10px;padding:16px}
+.wp-review-grid b{font-family:var(--ui);font-size:16px;color:var(--heading)}
+.wp-review-grid p{margin:6px 0 0;font-size:14.5px;line-height:1.5;color:var(--muted)}
+.wp-flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:18px 0 0;padding-top:16px;border-top:1px solid var(--line);font-family:var(--ui);font-weight:600;font-size:14.5px;color:var(--heading)}
+.wp-flow svg{color:var(--accent)}
+.wp-qas{margin-top:22px;display:grid;gap:10px}
+.wp-qa{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:0 20px}
+.wp-qa summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;font-family:var(--ui);font-weight:600;font-size:17px;color:var(--heading)}
+.wp-qa summary::-webkit-details-marker{display:none}
+.wp-qa summary .pm{flex:none;color:var(--accent);transition:transform .2s}
+.wp-qa[open] summary .pm{transform:rotate(45deg)}
+.wp-qa p{margin:0 0 20px;color:var(--muted);line-height:1.65;max-width:75ch}
+.wp-inline{background:none;border:0;padding:0;font:inherit;font-weight:700;color:var(--accent);text-decoration:underline;cursor:pointer}
+@media (max-width:900px){.wp-grid3,.wp-gov{grid-template-columns:1fr}.wp-gov{gap:28px}}
+@media (max-width:640px){.wp-review-grid{grid-template-columns:1fr}.wp-ctas .btn{width:100%;justify-content:center}}
+@media (prefers-reduced-motion:reduce){.wp-ways a svg,.wp-qa summary .pm{transition:none}}
+
+/* ---------- Start Here: Print page ---------- */
+.sh-panel ul{list-style:none;margin:0;padding:0}
+.sh-panel li{padding:15px 2px;border-top:1px solid var(--hair);font-family:var(--display);font-size:22px;line-height:1.3;color:#fff}
+.sh-choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.sh-choice{display:flex;flex-direction:column;align-items:flex-start;gap:10px;text-align:left;min-height:140px;padding:22px;background:var(--surface);border:1px solid var(--line);border-radius:14px;cursor:pointer;transition:border-color .15s,box-shadow .15s,transform .15s}
+.sh-choice:hover{border-color:var(--cyan);transform:translateY(-2px);box-shadow:var(--shadow)}
+.sh-choice[aria-pressed="true"]{border:2px solid var(--cyan);background:var(--chip-bg);padding:21px}
+.sh-choice-t{font-family:var(--display);font-size:23px;line-height:1.3;color:var(--heading)}
+.sh-answer{margin-top:18px;padding:32px;border-radius:18px;background:var(--deep);color:#fff;scroll-margin-top:150px}
+.sh-answer h3{margin:0 0 12px;font-family:var(--ui);font-size:26px;line-height:1.25;color:#fff}
+.sh-answer p{margin:0 0 14px;max-width:70ch;font-size:16.5px;line-height:1.6;color:var(--on-deep-muted)}
+.sh-answer .sh-answer-plan{display:inline-block;margin:4px 0 14px;padding:6px 12px;border-radius:6px;background:#7FDCF5;color:#00263D;font-family:var(--ui);font-weight:700;font-size:14.5px}
+.sh-answer .hero-ctas{justify-content:flex-start;margin-top:8px;gap:12px}
+.sh-answer .btn{gap:10px}
+.sh-answer:focus{outline:none}
+.sounds a.sh-sounds-link{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;text-align:left;width:100%;font-family:var(--ui);font-weight:600;font-size:19px;line-height:1.35;color:#fff}
+.sounds a.sh-sounds-link:hover .go{filter:brightness(1.1)}
+@media (max-width:900px){.sh-choices{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.sh-choices{grid-template-columns:1fr}.sh-choice{min-height:0}.sh-answer{padding:24px}.sh-answer .btn{width:100%;justify-content:center}}
+@media (prefers-reduced-motion:reduce){.sh-choice{transition:none}}
 
 /* ---------- Office copiers & all-in-ones page ---------- */
 .oc-view{padding-bottom:24px}
@@ -984,7 +1055,7 @@ main section{scroll-margin-top:90px}
       <div class="tablist" role="tablist" aria-label="Areas of work"><button class="tab" role="tab" id="tab-print" aria-controls="tp-print" aria-selected="true" tabindex="0"><small>01</small>Everyday print</button><button class="tab" role="tab" id="tab-comms" aria-controls="tp-comms" aria-selected="false" tabindex="-1"><small>02</small>Communications</button><button class="tab" role="tab" id="tab-mail" aria-controls="tp-mail" aria-selected="false" tabindex="-1"><small>03</small>Mail</button><button class="tab" role="tab" id="tab-prod" aria-controls="tp-prod" aria-selected="false" tabindex="-1"><small>04</small>Production</button><button class="tab" role="tab" id="tab-tech" aria-controls="tp-tech" aria-selected="false" tabindex="-1"><small>05</small>Technology &amp; security</button></div>
       <div class="tabpanel" role="tabpanel" id="tp-print" aria-labelledby="tab-print">
   <div><h3>Keep everyday print out of the way.</h3><p>Devices, service, supplies and software that work as one system, sized to how your teams print today and ready to change when they do.</p><div class="tags"><span class="tag">Managed Print</span><span class="tag">Office Print &amp; MFPs</span><span class="tag">Workflow &amp; Software</span></div><a class="text-link" href="#print-document">Explore Print &amp; Document Solutions <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-  <div class="sounds"><p class="k">Sound familiar?</p><button data-start-stem="print">Our everyday print is harder and more expensive than it should be…<span class="go" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button><p class="sub">Workplace Print Plans bring devices, service and supplies together in one plan.</p></div>
+  <div class="sounds"><p class="k">Sound familiar?</p><a class="sh-sounds-link" href="#start-here-print">Our everyday print is harder and more expensive than it should be…<span class="go" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a><p class="sub">Workplace Print Plans bring devices, service and supplies together in one plan.</p></div>
 </div><div class="tabpanel" role="tabpanel" id="tp-comms" aria-labelledby="tab-comms" hidden>
   <div><h3>Make physical communications work harder.</h3><p>Get campaigns and printed materials from idea to finished piece with fewer handoffs and shared templates every department can use.</p><div class="tags"><span class="tag">Campaign Print Studio</span><span class="tag">Shared Templates</span><span class="tag">Print Production</span></div><a class="text-link" href="#campaign-print-studio">See Campaign Print Studio <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
   <div class="sounds"><p class="k">Sound familiar?</p><button data-start-stem="comms">We need our physical communications to work harder…<span class="go" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button><p class="sub">New from SumnerOne, built for teams who send printed pieces that need a response.</p></div>
@@ -2382,7 +2453,7 @@ main section{scroll-margin-top:90px}
         <p class="pd-intro">The price on the device matters. But so do the service calls, the security settings, the wasted pages and the time your team spends keeping everything moving.</p>
       </div>
       <div class="pd-hgrid"><div class="pd-hc"><p class="pd-hc-q">“Our printing costs are hard to explain.”</p><a href="#pd-managed">Manage costs <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div><div class="pd-hc"><p class="pd-hc-q">“IT has inherited every printer problem.”</p><a href="#pd-service">Support the fleet <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div><div class="pd-hc"><p class="pd-hc-q">“We don’t know how secure our printing is.”</p><a href="#pd-security">Explore security <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div><div class="pd-hc"><p class="pd-hc-q">“Every office does things differently.”</p><a href="#pd-software">Connect the environment <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
-      <div class="pd-bridge"><p><b>Just need reliable equipment, service and a clear price?</b> You don’t have to navigate every technology category to get started.</p><a class="text-link" href="#pd-plans">See Workplace Print Plans <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      <div class="pd-bridge"><p><b>Just need reliable equipment, service and a clear price?</b> You don’t have to navigate every technology category to get started.</p><span class="sh-bridge-links"><a class="text-link" href="#start-here-print">Not sure? See where we’d start <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="text-link" href="#workplace-print-plans">See Workplace Print Plans <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></span></div>
     </div>
   </section>
 
@@ -2477,7 +2548,7 @@ main section{scroll-margin-top:90px}
         <p class="pd-intro">Not every organization wants the same level of management. Our three approaches start with how much simplicity, control and accountability you want from your print partner.</p>
       </div>
       <div class="pd-plangrid"><article class="pd-planc"><p class="pd-label">1 / Simplicity</p><h3>Core</h3><p class="pd-planc-head">Keep printing simple.</p><p class="pd-planc-desc">A straightforward approach to office equipment, dependable service and supplies, and transparent printing costs.</p><p class="pd-planc-fit">For the customer who wants printing to work and pricing to make sense.</p></article><article class="pd-planc pd-planc--feat"><span class="pd-planc-badge">Our modern workplace direction</span><p class="pd-label">2 / Modern workplace</p><h3>Connected</h3><p class="pd-planc-head">Print for the modern workplace.</p><p class="pd-planc-desc">A more thoughtful print environment designed around today’s IT, management and security needs, beyond a price-per-page discussion.</p><p class="pd-planc-fit">For the customer who expects office printing to operate like modern technology.</p></article><article class="pd-planc"><p class="pd-label">3 / Governance</p><h3>Complete</h3><p class="pd-planc-head">Print managed. Performance visible.</p><p class="pd-planc-desc">Greater visibility into usage, spending, access and security posture, with SumnerOne helping turn the information into decisions and follow-through.</p><p class="pd-planc-fit">For the customer who wants governance and accountability, not just dashboards.</p></article></div>
-      <div class="pd-actions"><a class="btn btn-solid btn-lg" href="#contact">Talk through your options <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><p>Plan inclusions and comparison details are intentionally deferred in this concept.</p></div>
+      <div class="pd-actions"><a class="btn btn-solid btn-lg" href="#contact">Talk through your options <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="text-link" href="#wp-compare">Compare the plans <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
     </div>
   </section>
 
@@ -2495,6 +2566,184 @@ main section{scroll-margin-top:90px}
       var f=b.dataset.filter;
       btns.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
       g.querySelectorAll('.pd-dev').forEach(function(c){c.hidden=!(f==='all'||c.dataset.type===f);});
+    }); });
+  })();
+  </script>
+</main>
+
+<main class="pd-view wp-view" id="wp-view" hidden aria-labelledby="wp-h">
+  <section class="pd-hero">
+    <div class="wrap pd-hero-in">
+      <div>
+        <p class="slash">Workplace Print Plans · Core · Connected · Complete</p>
+        <h1 id="wp-h" class="h-display">Printing should be one less thing to worry about.</h1>
+        <p class="lead">Maybe you just want reliable printers and a bill you can understand. Maybe your IT team needs printing set up and supported like the rest of your technology. Or maybe you need a clearer picture of what printing costs across the whole business.</p>
+        <p class="wp-lead2">That’s why we have three plans. You choose how much help you need.</p>
+        <div class="hero-ctas"><a class="btn btn-solid btn-lg" href="#wp-fit">Find the right starting point <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="text-link" href="#wp-compare">Compare the plans <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      </div>
+      <nav class="pd-env wp-ways" aria-label="Three ways to work with us">
+        <p class="pd-env-title">Three ways to work with us</p>
+        <ul>
+          <li><a href="#wp-card-core"><b>Core.</b> Keep it simple. <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+          <li><a href="#wp-card-connected"><b>Connected.</b> Bring IT into the picture. <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+          <li><a href="#wp-card-complete"><b>Complete.</b> See the whole picture. <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+        </ul>
+      </nav>
+    </div>
+  </section>
+
+  <nav class="pi-subnav pd-subnav" aria-label="Workplace Print Plans sections"><ul><li class="pd-subnav-label">On this page</li><li><a href="#wp-fit" data-pi-link="wp-fit"><span>1</span>Find your fit</a></li><li><a href="#wp-difference" data-pi-link="wp-difference"><span>2</span>The difference</a></li><li><a href="#wp-compare" data-pi-link="wp-compare"><span>3</span>Compare</a></li><li><a href="#wp-complete" data-pi-link="wp-complete"><span>4</span>Complete in action</a></li><li><a href="#wp-answers" data-pi-link="wp-answers"><span>5</span>Straight answers</a></li><li><a href="#wp-next" data-pi-link="wp-next"><span>6</span>Let’s talk</a></li></ul></nav>
+
+  <section class="pd-sec pd-sec--warm" id="wp-fit" aria-labelledby="wp-fit-h">
+    <div class="wrap">
+      <p class="pd-eyebrow"><span class="pd-eyebrow-n">1 / 6</span>Find your fit</p>
+      <div class="pd-head"><h2 id="wp-fit-h" class="h-display">Which sounds most like you?</h2><p class="pd-intro">Start with what you want us to handle. The details come next.</p></div>
+      <div class="pd-plangrid"><article class="pd-planc wp-fit" id="wp-card-core"><p class="pd-label">Core / Simple · Transparent · Trusted</p><h3>Core</h3><p class="wp-quote">“I want printing to work, and I want to know what I’m paying for.”</p><p class="pd-planc-desc">Dependable equipment, service and supplies. Clear pricing built around the printing and support you need, without a bigger management program you don’t want.</p><p class="wp-fitline">A good fit when you want dependable printing and a bill that makes sense.</p><a class="btn btn-ghost wp-btn" href="#wp-compare">See how Core compares <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article><article class="pd-planc wp-fit pd-planc--feat" id="wp-card-connected"><span class="pd-planc-badge">Our pick for the modern workplace</span><p class="pd-label">Connected / Print that works with IT</p><h3>Connected</h3><p class="wp-quote">“Our printers are on the network. They should be set up and supported that way.”</p><p class="pd-planc-desc">Printers are part of your IT setup. Connected focuses on more deliberate configuration, documentation and coordination with your IT team.</p><p class="wp-fitline">Where we’d start for most workplaces with networked printers and an IT team.</p><a class="btn btn-solid wp-btn" href="#wp-compare">See how Connected compares <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article><article class="pd-planc wp-fit" id="wp-card-complete"><p class="pd-label">Complete / Visibility · Control · Accountability</p><h3>Complete</h3><p class="wp-quote">“We need someone keeping track of all this, and showing us what’s happening.”</p><p class="pd-planc-desc">For businesses that want a clearer picture of spending, usage, user access and security checks, with help making sense of the information.</p><p class="wp-fitline">A good fit when someone needs to oversee printing across teams or locations.</p><a class="btn btn-ghost wp-btn" href="#wp-complete">See Complete in action <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article></div>
+      <div class="pd-callout wp-gap"><p><b>There isn’t a wrong answer here.</b> If all you need is dependable printing and a clear price, Core is a sensible choice. If printing needs to work more closely with IT, we’d start with Connected. If you need someone to help manage the bigger picture, let’s talk about Complete.</p></div>
+    </div>
+  </section>
+
+  <section class="pd-sec" id="wp-difference" aria-labelledby="wp-difference-h">
+    <div class="wrap">
+      <p class="pd-eyebrow"><span class="pd-eyebrow-n">2 / 6</span>The difference</p>
+      <div class="pd-head"><h2 id="wp-difference-h" class="h-display">You choose how much of the job we take on.</h2><p class="pd-intro">It’s not about buying a fancier printer. It’s about the work you want us to handle.</p></div>
+      <div class="wp-grid3"><article class="wp-diff"><p class="pd-label">Core / Keep it running</p><h3>Keep everyday printing working.</h3><p>Equipment, service, supplies and practical help when everyday printing problems arise.</p></article><article class="wp-diff"><p class="pd-label">Connected / Work with IT</p><h3>Make printing work better with IT.</h3><p>Go beyond everyday troubleshooting with a more deliberate approach to secure device setup, documentation and IT coordination.</p></article><article class="wp-diff"><p class="pd-label">Complete / See the bigger picture</p><h3>Help oversee the whole print program.</h3><p>Look at spending, usage and controls, and what needs attention next.</p></article></div>
+      <div class="pd-brandbar wp-gap"><p class="wp-bar-text"><b>More software isn’t the point.</b> Tools like PaperCut and Canon uniFLOW can help manage printing. The question is what you need those tools, and SumnerOne, to do.</p><a class="btn btn-solid" href="#wp-compare">See the differences <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    </div>
+  </section>
+
+  <section class="pd-sec pd-sec--mist" id="wp-compare" aria-labelledby="wp-compare-h">
+    <div class="wrap">
+      <p class="pd-eyebrow"><span class="pd-eyebrow-n">3 / 6</span>Compare</p>
+      <div class="pd-head"><h2 id="wp-compare-h" class="h-display">Here’s what changes between the plans.</h2><p class="pd-intro">This is the short version. The devices, software, service details and pricing for your business belong in your specific proposal.</p></div>
+      <div class="oc-table-wrap" tabindex="0" role="region" aria-label="Plan comparison table">
+        <table class="oc-table wp-table">
+          <thead><tr><th scope="col">What you’re looking for</th><th scope="col">Core</th><th scope="col" class="wp-hl">Connected</th><th scope="col">Complete</th></tr></thead>
+          <tbody><tr><th scope="row">The main job</th><td>Keep printing dependable and costs understandable</td><td class="wp-hl">Bring print setup and support more deliberately into IT</td><td>Make the whole print program easier to oversee</td></tr><tr><th scope="row">Equipment, service and supplies</th><td>The focus of the plan</td><td class="wp-hl">The foundation</td><td>The foundation</td></tr><tr><th scope="row">Setup and device security</th><td>Routine installation; managed secure configuration is not part of standard Core</td><td class="wp-hl">More deliberate secure configuration and IT coordination</td><td>Builds on Connected</td></tr><tr><th scope="row">Print management software</th><td>Not part of the basic offer</td><td class="wp-hl">Discussed when needed</td><td>Chosen to support the agreed controls and reporting</td></tr><tr><th scope="row">What you can see</th><td>What your printing costs</td><td class="wp-hl">How printing is working with your IT setup</td><td>Broader spending, usage and access information</td></tr><tr><th scope="row">What you want from us</th><td>Help get everyday printing working again, with costs made clear</td><td class="wp-hl">Coordinate print configuration and support responsibilities with IT</td><td>Help interpret information and recommend next steps</td></tr></tbody>
+        </table>
+      </div>
+      <p class="pd-note">We’ll discuss what matters in your workplace and put the agreed scope in the proposal. This overview isn’t a list of automatically included software licenses or security services.</p>
+      <div class="hero-ctas wp-ctas"><a class="btn btn-solid btn-lg" href="#wp-next">Talk about your fit <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-ghost btn-lg" href="#pd-software">Explore print management software <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    </div>
+  </section>
+
+  <section class="pd-sec" id="wp-complete" aria-labelledby="wp-complete-h">
+    <div class="wrap">
+      <p class="pd-eyebrow"><span class="pd-eyebrow-n">4 / 6</span>Complete in action</p>
+      <div class="wp-gov">
+        <div>
+          <h2 id="wp-complete-h" class="h-display">A report is only useful if someone makes sense of it.</h2>
+          <p class="pd-intro">Think about printing across several offices. You’ve got devices, users, invoices and reports. But who’s adding it all up? Who spots what changed? Who can explain it to the people paying the bills?</p>
+          <p class="pd-intro">That’s the idea behind Complete: not just getting more data, but having someone help you use it to make decisions.</p>
+          <p class="pd-intro"><b>The software depends on the job.</b> PaperCut, Canon uniFLOW and other tools can support different kinds of control and reporting. The right setup depends on your printers, people and needs.</p>
+        </div>
+        <aside class="wp-review" aria-label="Example governance review">
+          <p class="pd-label">Example / Questions a governance review could answer</p>
+          <h3>A clearer picture of your printing.</h3>
+          <div class="wp-review-grid"><div><b>Spending</b><p>What are we spending, and where?</p></div><div><b>Usage</b><p>Which devices and locations are doing the work?</p></div><div><b>Access</b><p>Who can print what, and how are those rules managed?</p></div><div><b>Security checks</b><p>What’s been checked, and what still needs attention?</p></div></div>
+          <p class="wp-flow">What matters <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> What we’d recommend <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg> Who does what next</p>
+        </aside>
+      </div>
+      <div class="pd-callout wp-gap"><p><b>What Complete means for your business will be defined together.</b> The software, reports, review schedule and any security checks need to match the work you want done. This is an example, not a fixed package of deliverables.</p></div>
+    </div>
+  </section>
+
+  <section class="pd-sec pd-sec--warm" id="wp-answers" aria-labelledby="wp-answers-h">
+    <div class="wrap">
+      <p class="pd-eyebrow"><span class="pd-eyebrow-n">5 / 6</span>Straight answers</p>
+      <div class="pd-head"><h2 id="wp-answers-h" class="h-display">You should know exactly what you’re signing up for.</h2><p class="pd-intro">No mystery about the bill. No guessing who handles what. And no confusing a software feature with a service someone is actually providing.</p></div>
+      <div class="wp-grid3"><article class="wp-diff"><h3>What am I paying for?</h3><p>Understand what is fixed, how printing is charged, what service covers and what any added software or services cost.</p></article><article class="wp-diff"><h3>Who takes care of what?</h3><p>Know where SumnerOne’s responsibilities end, where your IT team steps in and who to call when something goes wrong.</p></article><article class="wp-diff"><h3>What if our needs change?</h3><p>Understand the agreement term, renewal language and options before you sign. Ask about the choices available for your situation.</p></article></div>
+      <div class="wp-qas"><details class="wp-qa"><summary>Is Core just the cheaper option?<svg class="pm" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Core is for customers who want dependable printing, practical support and understandable costs. It’s a different need, not a lesser one. Our goal is a fair agreement, not just the lowest advertised page rate.</p></details><details class="wp-qa"><summary>Does Core include a secure device configuration service?<svg class="pm" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>No. Managed secure device configuration is not part of standard Core. Routine installation is different from the documented secure configuration and IT coordination we discuss under Connected. We’ll spell out the agreed work in your proposal.</p></details><details class="wp-qa"><summary>Do we need Connected if our printers are on the network?<svg class="pm" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Not automatically. Most office printers connect to a network. The difference is how much secure configuration, documentation and coordination you want SumnerOne to take on. Connected is where we’d start for most workplaces that want printing managed more deliberately with IT.</p></details><details class="wp-qa"><summary>What if the problem involves a driver or network connection?<svg class="pm" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>We start with the printing problem, not whether someone calls it a hardware issue or an IT issue. Everyday troubleshooting and larger changes to your IT systems can require different kinds of work. We’ll make the support scope and responsibilities clear in your proposal.</p></details><details class="wp-qa"><summary>Does Complete mean buying a big software package?<svg class="pm" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Not necessarily. PaperCut, uniFLOW and other print-management tools can help, but software alone doesn’t manage your spending or make decisions. We’d start with the information and controls you need, then work out the right approach.</p></details><details class="wp-qa"><summary>Is this the same as round-the-clock cybersecurity monitoring?<svg class="pm" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>No. Secure setup, print access controls and checking device settings are different from continuous threat monitoring or a security operations center. We’d define any security-related work clearly in your proposal.</p></details></div>
+    </div>
+  </section>
+
+  <section class="pd-sec" id="wp-next" aria-labelledby="wp-next-h">
+    <div class="wrap">
+      <p class="pd-eyebrow"><span class="pd-eyebrow-n">6 / 6</span>Let’s talk</p>
+      <div class="pd-head"><h2 id="wp-next-h" class="h-display">Tell us what you need. We’ll help with the next step.</h2><p class="pd-intro">Start with the thing you want to stop worrying about. We’ll work from there.</p></div>
+      <div class="wp-grid3"><article class="wp-next"><h3>Keep printing simple.</h3><p>For Core, tell us what you’re printing, roughly how much, and what you want from service and pricing.</p><a class="btn btn-ghost wp-btn" href="#contact">Talk about Core <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article><article class="wp-next"><h3>Get IT involved.</h3><p>For Connected, let’s talk about your printers, network, security requirements and support needs.</p><a class="btn btn-solid wp-btn" href="#contact">Talk about Connected <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article><article class="wp-next"><h3>Get a handle on the whole picture.</h3><p>For Complete, let’s start with the costs, usage and controls you need help managing.</p><a class="btn btn-ghost wp-btn" href="#contact">Talk about Complete <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article></div>
+      <div class="pd-callout wp-gap"><p><b>Not sure where to start?</b> <a class="wp-inline" href="#start-here-print">Start Here</a> lets you choose the print problem that’s bothering you most.</p></div>
+    </div>
+  </section>
+</main>
+
+<main class="pd-view sh-view" id="sh-view" hidden aria-labelledby="sh-h">
+  <section class="pd-hero">
+    <div class="wrap pd-hero-in">
+      <div>
+        <p class="slash">Start Here · Print</p>
+        <h1 id="sh-h" class="h-display">Our printing is more of a hassle than it should be.</h1>
+        <p class="lead">Between the printers, the service, the bills and the contract, printing can take up a lot more time and attention than it deserves.</p>
+        <p class="wp-lead2">You have better things to worry about. We can help make printing one less of them.</p>
+        <div class="hero-ctas"><a class="btn btn-solid btn-lg" href="#sh-choose">See where we’d start <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="text-link" href="#workplace-print-plans">See Core, Connected and Complete <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      </div>
+      <div class="pd-env sh-panel">
+        <p class="pd-env-title">Where printing gets complicated</p>
+        <ul><li>Breakdowns that keep coming back</li><li>Bills that are hard to explain</li><li>Printers that need attention from IT</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <nav class="pi-subnav pd-subnav" aria-label="Start Here: Print sections"><ul><li class="pd-subnav-label">Start Here</li><li><a href="#sh-choose" data-pi-link="sh-choose"><span>1</span>What’s wrong</a></li><li><a href="#sh-patterns" data-pi-link="sh-patterns"><span>2</span>What we’d check</a></li><li><a href="#sh-fit" data-pi-link="sh-fit"><span>3</span>Your options</a></li><li><a href="#sh-next" data-pi-link="sh-next"><span>4</span>Talk with us</a></li></ul></nav>
+
+  <section class="pd-sec pd-sec--warm" id="sh-choose" aria-labelledby="sh-choose-h">
+    <div class="wrap">
+      <p class="pd-eyebrow"><span class="pd-eyebrow-n">1 / 4</span>Start with the problem</p>
+      <div class="pd-head"><h2 id="sh-choose-h" class="h-display">What’s going wrong with printing?</h2><p class="pd-intro">Pick the issue that sounds most familiar. We’ll show you what we’d look at first and which options may fit.</p></div>
+      <div class="sh-choices" role="group" aria-label="Choose the problem that sounds most familiar"><button type="button" class="sh-choice" data-choice="service" aria-pressed="false" aria-controls="sh-answer"><span class="pd-label">Service</span><span class="sh-choice-t">Things keep breaking or taking too long to fix.</span></button><button type="button" class="sh-choice" data-choice="totalcost" aria-pressed="false" aria-controls="sh-answer"><span class="pd-label">Total cost</span><span class="sh-choice-t">Nobody can explain what printing really costs us.</span></button><button type="button" class="sh-choice" data-choice="billing" aria-pressed="false" aria-controls="sh-answer"><span class="pd-label">Billing</span><span class="sh-choice-t">Our print bill is confusing, or the charges keep changing.</span></button><button type="button" class="sh-choice" data-choice="security" aria-pressed="false" aria-controls="sh-answer"><span class="pd-label">Security</span><span class="sh-choice-t">I’m not sure our printers are secure.</span></button><button type="button" class="sh-choice" data-choice="agreement" aria-pressed="false" aria-controls="sh-answer"><span class="pd-label">Agreement</span><span class="sh-choice-t">Our print contract doesn’t fit anymore.</span></button><button type="button" class="sh-choice" data-choice="all" aria-pressed="false" aria-controls="sh-answer"><span class="pd-label">Not sure</span><span class="sh-choice-t">It’s a bit of everything. We need help sorting it out.</span></button></div>
+      <div class="sh-answer" id="sh-answer" hidden tabindex="-1" aria-live="polite">
+        <p class="pd-env-title">Your starting point</p>
+        <h3 id="sh-answer-title"></h3>
+        <p id="sh-answer-explain"></p>
+        <p class="sh-answer-plan" id="sh-answer-plan"></p>
+        <p id="sh-answer-why"></p>
+        <div class="hero-ctas"><a class="btn btn-cyan" id="sh-answer-link" href="#workplace-print-plans">Explore the plans</a><a class="btn btn-line-light" href="#contact">Talk it through <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      </div>
+      <div class="pd-callout wp-gap"><p><b>One problem can have more than one answer.</b> A bill that’s hard to follow is one thing. Tracking print costs across several locations is another. We’ll look at what matters to you before suggesting a plan.</p></div>
+    </div>
+  </section>
+
+  <section class="pd-sec" id="sh-patterns" aria-labelledby="sh-patterns-h">
+    <div class="wrap">
+      <p class="pd-eyebrow"><span class="pd-eyebrow-n">2 / 4</span>Where we’d look</p>
+      <div class="pd-head"><h2 id="sh-patterns-h" class="h-display">Where printing problems usually start.</h2><p class="pd-intro">Most print problems involve one or more of these areas: equipment and service, IT and security, or the total cost.</p></div>
+      <div class="wp-grid3"><article class="wp-diff"><p class="pd-label">Reliability and support</p><h3>When printing stops, work stops.</h3><p>We’d look at the equipment, service history and how long people wait for a working printer. The right fix depends on what keeps going wrong.</p></article><article class="wp-diff"><p class="pd-label">IT and security</p><h3>Printers are part of your network.</h3><p>Drivers, device settings and user access all matter. So does what happens to a sensitive document after someone clicks Print.</p></article><article class="wp-diff"><p class="pd-label">Visibility and spending</p><h3>The bill isn’t always the whole cost.</h3><p>Printing costs can show up in several places: equipment, supplies, service, outside print jobs and staff time. It helps to see them together.</p></article></div>
+    </div>
+  </section>
+
+  <section class="pd-sec pd-sec--mist" id="sh-fit" aria-labelledby="sh-fit-h">
+    <div class="wrap">
+      <p class="pd-eyebrow"><span class="pd-eyebrow-n">3 / 4</span>Choose the level of help</p>
+      <div class="pd-head"><h2 id="sh-fit-h" class="h-display">How much help do you want with printing?</h2><p class="pd-intro">Some businesses want reliable printers and a straightforward bill. Others want more help with IT, security, usage or spending. We offer three ways to work with us.</p></div>
+      <div class="pd-plangrid"><article class="pd-planc wp-fit"><p class="pd-label">Core / Simplicity</p><h3>Core</h3><p class="wp-quote">“Keep it working, and make the bill clear.”</p><p class="pd-planc-desc">For customers who want dependable equipment, supplies and service with costs they can understand.</p><p class="wp-fitline">For customers who want to keep printing simple.</p><a class="btn btn-ghost wp-btn" href="#wp-card-core">Explore Core <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article><article class="pd-planc wp-fit pd-planc--feat"><span class="pd-planc-badge">Modern workplace recommendation</span><p class="pd-label">Connected / IT-aware print</p><h3>Connected</h3><p class="wp-quote">“Our printers are on the network. Let’s manage them that way.”</p><p class="pd-planc-desc">For businesses that want more deliberate print configuration, security and coordination with IT.</p><p class="wp-fitline">Our recommendation for most workplaces today.</p><a class="btn btn-solid wp-btn" href="#wp-card-connected">Explore Connected <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article><article class="pd-planc wp-fit"><p class="pd-label">Complete / Governance</p><h3>Complete</h3><p class="wp-quote">“Show us what’s happening, and help us stay on top of it.”</p><p class="pd-planc-desc">For organizations that want visibility into spending, usage, access and print security, plus help deciding what to do about it.</p><p class="wp-fitline">For teams that need stronger oversight and accountability.</p><a class="btn btn-ghost wp-btn" href="#wp-card-complete">Explore Complete <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article></div>
+      <div class="pd-brandbar wp-gap"><p class="wp-bar-text"><b>Want to see the details?</b> Compare Core, Connected and Complete side by side.</p><a class="btn btn-solid" href="#wp-compare">Compare the plans <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    </div>
+  </section>
+
+  <section class="pd-sec" id="sh-next" aria-labelledby="sh-next-h">
+    <div class="wrap">
+      <p class="pd-eyebrow"><span class="pd-eyebrow-n">4 / 4</span>Talk with us</p>
+      <div class="pd-head"><h2 id="sh-next-h" class="h-display">Tell us what’s happening. We’ll help with the next step.</h2><p class="pd-intro">A recent bill, service history or equipment list can be helpful. Or just tell us what isn’t working. We’ll start there.</p></div>
+      <div class="wp-grid3"><article class="wp-diff"><h3>If you want straightforward printing</h3><p>Start with Core to talk about equipment, service, supplies and pricing.</p></article><article class="wp-diff"><h3>If IT is spending time on printing</h3><p>Explore Connected and how printing fits your network, security needs and support expectations.</p></article><article class="wp-diff"><h3>If leaders need a clearer picture</h3><p>Explore Complete for greater visibility into costs, usage and controls.</p></article></div>
+      <div class="hero-ctas wp-ctas"><a class="btn btn-solid btn-lg" href="#workplace-print-plans">Compare Workplace Print Plans <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-ghost btn-lg" href="#contact">Talk to SumnerOne <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    </div>
+  </section>
+  <script>
+  (function(){
+    var R={"service": {"title": "Let’s see why the same problems keep coming back.", "explain": "We’d look at which machines fail, what the service history shows, and how long people wait for a working printer. That helps us tell whether the issue is equipment, service, or both.", "plan": "Start with Core or Connected", "why": "Core may be enough if you mainly want dependable equipment and service. Connected is worth exploring if these problems regularly involve your IT team.", "link": "#wp-compare", "cta": "Compare Core and Connected"}, "totalcost": {"title": "Let’s put the full cost in one place.", "explain": "The price per page is only part of the picture. We’d look at equipment, usage, supplies, service and any printing you send outside the office.", "plan": "Explore Complete", "why": "Complete is worth exploring if you need costs by location or department and help managing the bigger picture. If you mainly want a clearer bill, Core may be enough.", "link": "#wp-card-complete", "cta": "Explore Complete"}, "billing": {"title": "Your print bill should make sense.", "explain": "We’d start with what you’re being charged for: equipment, printed pages, supplies, service and any extras. Then we’d look at why the charges change.", "plan": "Explore Core first", "why": "Core is designed for customers who want dependable printing and straightforward pricing. You may not need a more involved management plan.", "link": "#wp-card-core", "cta": "Explore Core"}, "security": {"title": "Let’s look at how the printers are set up.", "explain": "We’d start with print drivers and the path a job takes to the device, then look at device settings, who can use the printer and what happens to printed documents.", "plan": "Explore Connected", "why": "Connected is our recommended starting point for IT-aware printing and security setup. Complete is worth exploring when you also need broader reporting and oversight.", "link": "#wp-card-connected", "cta": "Explore Connected"}, "agreement": {"title": "Let’s look at what your contract covers.", "explain": "We’d review the equipment, how much you print, what service is included and the renewal terms. Then we can talk about what still fits and what needs to change.", "plan": "Start with a conversation", "why": "A contract problem doesn’t point to one particular plan. The best choice depends on what you need going forward.", "link": "#contact", "cta": "Talk about your contract"}, "all": {"title": "Let’s sort out what matters most.", "explain": "We’d start with the equipment and service, the bills, any IT concerns and what the contract says. Usually a few problems need attention before the others.", "plan": "Talk with SumnerOne", "why": "Once we understand what’s happening, we can look at whether Core, Connected or Complete is the right starting point.", "link": "#contact", "cta": "Talk to SumnerOne"}};
+    var btns=[].slice.call(document.querySelectorAll('#sh-view .sh-choice')), box=document.getElementById('sh-answer');
+    if(!box) return;
+    var arrow=' →';
+    btns.forEach(function(b){ b.addEventListener('click',function(){
+      var d=R[b.dataset.choice];
+      btns.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
+      document.getElementById('sh-answer-title').textContent=d.title;
+      document.getElementById('sh-answer-explain').textContent=d.explain;
+      document.getElementById('sh-answer-plan').textContent=d.plan;
+      document.getElementById('sh-answer-why').textContent=d.why;
+      var l=document.getElementById('sh-answer-link'); l.textContent=d.cta+arrow; l.setAttribute('href',d.link);
+      box.hidden=false;
+      box.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'});
     }); });
   })();
   </script>
@@ -2748,6 +2997,7 @@ window.S1Chooser=(function(){
               <div class="result-actions"><a class="btn btn-solid" href="#contact">Talk it through with SumnerOne</a><a class="btn btn-ghost" href="#solutions">Browse all solutions</a></div>`;
         } else {
           b+=`<ul class="endings">`+s.c.map((c,i)=>`<li><button class="ending" data-i="${i}"><span class="ghost">…</span>${esc(c[0])}</button></li>`).join('')+`</ul>`;
+          if(s.id==='print') b+=`<a class="deeper" href="#start-here-print">Or see where we’d start with printing</a>`;
         }
       } else {
         const [t,ok,mk,rf]=s.c[st.comp]; const o=ok&&OFF[ok]; const m=mk&&MOD[mk];
@@ -2758,6 +3008,7 @@ window.S1Chooser=(function(){
         if(o) b+=`<a class="btn btn-solid" ${linkAttrs(o)}>${esc(o.cta||((o.ext?'Go to ':'See ')+o.n))}${o.ext?' '+EXT:''}</a>`;
         b+=`<a class="btn ${o?'btn-ghost':'btn-solid'}" href="#contact">Talk it through with SumnerOne</a></div>`;
         if(o&&o.ext) b+=`<p class="offsite-note">Opens ${esc(o.ext)} in a new tab</p>`;
+        if(s.id==='print') b+=`<a class="deeper" href="#start-here-print">See where we’d start with printing</a>`;
         if(m) b+=`<a class="deeper" ${linkAttrs(m)}>How we think about this: ${esc(m.n)}</a>`;
       }
       root.innerHTML=`<div class="chooser-open"><section class="chooser-main" style="view-transition-name:sc-${s.id}" aria-labelledby="ch-h">${b}</section>${othersHTML(s)}</div>`;
@@ -2919,6 +3170,8 @@ window.S1Chooser=(function(){
     {key:'office-copiers',el:document.getElementById('oc-view'),title:'Office Copiers & All-in-Ones – SumnerOne'},
     {key:'mailing-distribution',el:document.getElementById('md-view'),title:'Mailing & Distribution – SumnerOne'},
     {key:'technology-cybersecurity',el:document.getElementById('tc-view'),title:'Technology & Cybersecurity – SumnerOne'},
+    {key:'start-here-print',el:document.getElementById('sh-view'),title:'Start Here: Printing Should Be Easier | SumnerOne',desc:'Printing more of a hassle than it should be? Pick the problem that sounds familiar and see what SumnerOne would check first, and which print plan may fit.'},
+    {key:'workplace-print-plans',el:document.getElementById('wp-view'),title:'Workplace Print Plans | Core, Connected & Complete | SumnerOne',desc:'Compare SumnerOne Workplace Print Plans: Core, Connected and Complete. Choose how much help you want with office printing, IT coordination and print oversight.'},
     {key:'print-document',el:document.getElementById('pd-view'),title:'Print & Document Solutions | Office Copiers, Managed Print & Secure Print | SumnerOne',desc:'Explore SumnerOne office copiers, managed print services, PaperCut, Canon uniFLOW, secure printing, and support. Find the right approach with Workplace Print Plans.'}
   ].filter(v=>v.el);
   function route(){
