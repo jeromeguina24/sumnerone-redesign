@@ -1,0 +1,176 @@
+{
+  "_readme": "Content for the 'What to consider' drawer on product cards. Each card's button has data-insight=\"<topic id>\". Edit questions and answers here; no code changes needed. Status 'draft' = written by the web team, awaiting sales/product review. Keep specs exactly as they appear on the cards.",
+  "pages": {
+    "production": { "eyebrow": "Production insights", "cta": "Let’s talk about your operation" }
+  },
+  "topics": {
+    "inkjet": {
+      "page": "production",
+      "about": "production inkjet",
+      "status": "draft",
+      "questions": [
+        { "q": "Is inkjet right for my work?", "a": "Inkjet earns its place when volumes are high, runs are short, or every piece is different. If most of your work is long, static runs, toner or offset may still be the better fit. We start by looking at a few months of your real job data." },
+        { "q": "How does quality compare with what we print today?", "a": "Production inkjet can come very close to offset on many papers, but results depend on the stock and the ink-and-paper pairing. Ask for samples printed from your own files, on your own paper, before you decide." },
+        { "q": "Which papers can I use?", "a": "Some inkjet presses need inkjet-treated stocks, while others run standard papers with a primer or specific settings. Paper cost and availability change the math, so we check your current paper list against the press before you commit." },
+        { "q": "What else needs to change?", "a": "Higher volume moves the bottleneck elsewhere. Prepress, color management, data handling and finishing all need to keep pace, so we plan the whole workflow around the press from day one." },
+        { "q": "How do I evaluate costs?", "a": "Compare cost per page, including ink, paper, service and labor, with what you stop paying for, such as outsourced work and make-ready. Running that comparison on your real job mix gives a far more honest answer than list prices." }
+      ]
+    },
+    "toner-color": {
+      "page": "production",
+      "about": "color production presses",
+      "status": "draft",
+      "questions": [
+        { "q": "Is a color toner press right for me?", "a": "Toner presses fit short to mid runs, quick turnarounds and variable data across a wide range of papers. If you print the same piece in very large quantities, inkjet may cost less per page." },
+        { "q": "How consistent will the color be?", "a": "Today’s presses hold color well from sheet to sheet and day to day, especially with inline color measurement and a regular calibration routine. Consistency depends as much on process and operator habits as on the press itself." },
+        { "q": "Which papers and weights can I run?", "a": "Most color presses handle a broad range of coated and uncoated stocks, and some reach heavy card weights. The imagePRESS V Series, for example, runs media up to 500 gsm. Synthetic and textured stocks are worth testing on your own jobs first." },
+        { "q": "What about specialty colors?", "a": "Some presses add a fifth station for metallic, fluorescent, white or clear effects, which is what the Revoria Press Color Series is built around. These effects can open up premium work, so it helps to know how often your customers would ask for it." },
+        { "q": "How do I evaluate costs?", "a": "Weigh cost per page, service terms and expected uptime alongside the purchase price. The right press is the one that keeps your busiest weeks on schedule." }
+      ]
+    },
+    "toner-mono": {
+      "page": "production",
+      "about": "black-and-white production presses",
+      "status": "draft",
+      "questions": [
+        { "q": "Is a dedicated black-and-white press worth it?", "a": "If much of your volume is manuals, books, statements or training materials, a monochrome press usually runs faster and costs less per page than printing the same work on a color device." },
+        { "q": "What speed do I actually need?", "a": "Size the press to your peak weeks and leave room for growth. The presses in this range run from up to 136 ppm to up to 328 ipm, so the right choice depends on volume, job length and how much duplex work you run." },
+        { "q": "Can it handle covers, tabs and inserts?", "a": "Most production monochrome systems can insert pre-printed covers and tabs and finish inline with stapling or booklet making. A list of the finished products you make today is the fastest way to configure it right." },
+        { "q": "What else needs to change?", "a": "Faster output puts pressure on how jobs are submitted, prepared and finished. A short review of how work reaches the press usually shows where time is lost before and after printing." },
+        { "q": "How do I evaluate costs?", "a": "Compare total cost per page, including service and supplies, with what you print and outsource today. Many in-plants find that bringing outsourced black-and-white work back in-house changes the numbers more than the press price does." }
+      ]
+    },
+    "continuous-feed": {
+      "page": "production",
+      "about": "continuous-feed printing",
+      "status": "draft",
+      "questions": [
+        { "q": "Is continuous-feed right for my volume?", "a": "Continuous-feed systems are built for operations producing millions of pages a month, such as statements, direct mail and book blocks. Below that, a cut-sheet press is usually simpler to run and easier to justify." },
+        { "q": "What does it take to keep it running?", "a": "Uptime depends on planned maintenance, trained operators and fast access to parts and service. We agree on support expectations with you before installation, so the system is backed for the volume it carries." },
+        { "q": "How does finishing work with roll-fed output?", "a": "Roll-fed presses connect to unwinders, cutters, folders or book-block systems, inline or near-line. The finishing setup often decides your real throughput, so we plan it alongside the press." },
+        { "q": "What else needs to change?", "a": "High volume depends on data preparation, print-stream management and page-level integrity checks. Plan workflow software and quality controls with the press, especially for transactional work." },
+        { "q": "How do I evaluate costs?", "a": "Model cost per page across your real volume, including paper, toner or ink, service, power and floor space. At this scale small differences per page add up quickly, so an honest projection matters more than a headline speed." }
+      ]
+    },
+    "cut-crease-fold": {
+      "page": "production",
+      "about": "cutting, creasing and folding",
+      "status": "draft",
+      "questions": [
+        { "q": "Where does finishing slow us down?", "a": "Start with where work waits today. If jobs stack up after the press for trimming, creasing or folding, a dedicated machine usually pays back quickly in staff time." },
+        { "q": "One multi-function machine or separate ones?", "a": "Slitter/cutter/creasers like the DC Series finish cards, postcards and brochures in a single pass, which suits repeat work. Separate cutters, creasers and folders give you more flexibility when jobs vary widely." },
+        { "q": "Why does creasing matter for digital print?", "a": "Toner and heavier coated stocks can crack along a fold. Creasing first keeps the fold clean, which matters most on covers, brochures and cards." },
+        { "q": "What else needs to change?", "a": "Accurate cuts depend on how files are set up. Registration marks added in prepress, and standard templates for repeat jobs, keep setup time low." },
+        { "q": "How do I evaluate costs?", "a": "Compare the machine with the staff hours spent finishing by hand and the work you send out today. For short runs, setup time per job matters as much as top speed." }
+      ]
+    },
+    "booklets": {
+      "page": "production",
+      "about": "booklet making and saddle stitching",
+      "status": "draft",
+      "questions": [
+        { "q": "Is in-house booklet making right for me?", "a": "If you regularly produce programs, catalogs, workbooks or newsletters, an automated booklet system removes hours of collating, stapling and trimming by hand." },
+        { "q": "Near-line or inline?", "a": "Near-line systems take finished sets from any press, which keeps your printers free for other work. Inline finishing saves handling but ties the finisher to one device. Most in-plants decide by how many presses feed the work." },
+        { "q": "How thick can booklets be?", "a": "Capacity depends on the paper weight and the model. Bring samples of the page counts and stocks you produce most, and we’ll confirm the fit." },
+        { "q": "What about longer runs?", "a": "For longer runs and flatter, sharper spines, a saddle stitching system like the iSaddle is built for sustained volume. Short, frequent jobs often suit a compact booklet system better." },
+        { "q": "How do I evaluate costs?", "a": "Count the labor hours spent on booklets today, plus anything you outsource. When booklets are tied to events or training dates, turnaround often matters as much as cost." }
+      ]
+    },
+    "perfect-binding": {
+      "page": "production",
+      "about": "in-house perfect binding",
+      "status": "draft",
+      "questions": [
+        { "q": "Is perfect binding right for my work?", "a": "Perfect binding suits manuals, reports, catalogs and soft-cover books where a square spine and printed title matter. For thinner pieces, saddle stitching is usually faster and costs less." },
+        { "q": "What volume can it handle?", "a": "Throughput depends on the model and book thickness. The DPB-500, for example, produces up to 360 books an hour. Size the binder to your busiest weeks and typical page counts." },
+        { "q": "What about short runs and one-offs?", "a": "Modern binders change over quickly between jobs, which makes short runs and even single books practical. For most in-plants, fast setup matters more than top speed." },
+        { "q": "What else needs to change?", "a": "Cover printing, grain direction and trimming to final size all affect the finished book. Many shops pair a binder with a trimmer and set up cover templates in prepress." },
+        { "q": "How do I evaluate costs?", "a": "Compare binding in-house with what you pay outside vendors today, including turnaround and shipping. Control over schedules and quality is often worth as much as the savings per book." }
+      ]
+    },
+    "die-cutting": {
+      "page": "production",
+      "about": "digital die cutting",
+      "status": "draft",
+      "questions": [
+        { "q": "Do I need a physical die?", "a": "Digital die cutters cut shapes straight from a file, with no die to order or store, which suits short runs and frequent design changes. For very long runs of one shape, a traditional die can still be faster." },
+        { "q": "Which materials can I cut?", "a": "Most handle paper, card and light board, and some go heavier: the DSM-1000 takes media up to 600 gsm. Test your thickest and most textured stocks before you commit." },
+        { "q": "What kind of work does it open up?", "a": "Short-run packaging, custom labels, tags, pocket folders and specialty mailers become practical in-house. A list of the pieces you decline or send out today is a good place to start." },
+        { "q": "What else needs to change?", "a": "Designers need cut-line templates and file standards so jobs arrive ready to run. A simple prepress checklist prevents most setup delays." },
+        { "q": "How do I evaluate costs?", "a": "Weigh the machine against outsourced die cutting, die costs and lead times. The new work you can offer customers often matters more than savings on existing jobs." }
+      ]
+    },
+    "embellishment": {
+      "page": "production",
+      "about": "spot UV, foil and lamination",
+      "status": "draft",
+      "questions": [
+        { "q": "Is embellishment worth bringing in-house?", "a": "If customers ask for premium covers, cards or packaging, raised spot UV and foil turn standard digital print into higher-value work. Start by counting how often those requests come in today." },
+        { "q": "Do I need screens or foil dies?", "a": "Digital embellishment applies effects straight from a file, so short runs and personalization are practical. Screens and foil dies mainly make sense for long, repeated runs." },
+        { "q": "Which stocks and sizes work?", "a": "Results depend on the paper and the print underneath, and the DuSense coaters take sheets up to B2. Test your most common stocks first, especially uncoated and textured ones." },
+        { "q": "What else needs to change?", "a": "Designers need a separate layer marking the spot UV or foil areas. File templates and a sample book help your customers see what is possible and order it correctly." },
+        { "q": "How do I evaluate costs?", "a": "Look at what customers will pay for embellished work, alongside consumables and setup time. Many shops treat embellishment as a way to win new work rather than a cost saving." }
+      ]
+    },
+    "flatbed-cutting": {
+      "page": "production",
+      "about": "digital flatbed cutting",
+      "status": "draft",
+      "questions": [
+        { "q": "Is a flatbed cutter right for me?", "a": "If you print signs, displays or packaging on boards or rolls, a digital cutter replaces hand trimming and outsourced cutting with accurate shapes from a file." },
+        { "q": "Which materials can it handle?", "a": "Flatbed cutters work with rigid boards and roll media, using different tools for cutting, creasing and routing. Share the materials you use most, and we’ll match the tooling to them." },
+        { "q": "How does it work with my printer?", "a": "A camera reads registration marks on the printed piece so the cut lines up with the print. Agreeing on file setup between the printer and the cutter keeps that registration reliable." },
+        { "q": "What else needs to change?", "a": "Plan early for floor space, dust extraction if you route materials, and operator training. Full-size boards need room to load from more than one side." },
+        { "q": "How do I evaluate costs?", "a": "Compare the cutter with the labor spent on hand finishing and what you pay to outsource cutting. Faster turnaround on signs and displays often brings in work you couldn’t take on before." }
+      ]
+    },
+    "flatbed-printing": {
+      "page": "production",
+      "about": "UV flatbed printing",
+      "status": "draft",
+      "questions": [
+        { "q": "Is this technology right for me?", "a": "UV flatbed printing fits shops that want to print directly onto rigid boards for signs, displays, décor and packaging, instead of mounting printed media. If most of your work is on rolls, a roll-to-roll printer may be the better first step." },
+        { "q": "What about throughput?", "a": "Speed depends on print mode and quality. The Arizona Series reaches up to 2,368 sq ft/hr at its fastest, but loading, unloading and finishing usually set your real daily output. We plan around your bed size and typical board sizes." },
+        { "q": "Which substrates can I use?", "a": "Flatbeds print on a wide range of rigid materials, such as foam board, acrylic and corrugated, and many also take roll media. The Arizona Series handles rigid media up to 2 inches thick. Always test ink adhesion on the specific materials you use." },
+        { "q": "What else needs to change?", "a": "Plan for cutting rigid media, often with a digital flatbed cutter, plus floor space, ventilation and operator training. White and clear inks add creative options and new file-preparation steps." },
+        { "q": "How do I evaluate costs?", "a": "Compare ink, media and maintenance with what you spend on outsourcing or mounting today. The new work you can offer, like décor and direct-to-board signage, often matters as much as the savings." }
+      ]
+    },
+    "roll-to-roll": {
+      "page": "production",
+      "about": "roll-to-roll signage printing",
+      "status": "draft",
+      "questions": [
+        { "q": "Is roll-to-roll right for my work?", "a": "Roll-to-roll printers suit banners, posters, wallcoverings and window and vehicle graphics. If much of your work goes on rigid boards, look at a flatbed instead." },
+        { "q": "UVgel or latex?", "a": "Both produce prints that are dry and ready to finish straight off the printer. The Colorado Series offers matte or gloss on demand, while HP Latex prints are odorless, which suits indoor spaces. The right one depends on your media mix and applications." },
+        { "q": "What about throughput?", "a": "Rated speeds run from up to 388 sq ft/hr on the HP Latex 830 to about 1,700 sq ft/hr on the Colorado Series. Real output depends on quality mode, media changes and how quickly prints are trimmed and laminated." },
+        { "q": "What else needs to change?", "a": "Finishing often becomes the bottleneck: trimming, laminating, grommeting and welding. Plan space and equipment for the steps after printing, plus a color profile for each media you use." },
+        { "q": "How do I evaluate costs?", "a": "Compare ink, media, maintenance and operator time with what you outsource today. Printing unattended overnight or on weekends can change the numbers considerably." }
+      ]
+    },
+    "photo-graphics": {
+      "page": "production",
+      "about": "photo, fine art and poster printing",
+      "status": "draft",
+      "questions": [
+        { "q": "Which printer fits my work?", "a": "The imagePROGRAF PRO Series is built for gallery-quality photo and fine art prints. The GP Series focuses on posters and signage in accurate brand color. Most customers choose by the work they produce most." },
+        { "q": "How accurate will the color be?", "a": "Both series are designed for consistent color, and results depend on calibration, media profiles and monitor setup. We plan color management as part of the installation." },
+        { "q": "Which media can I use?", "a": "These printers take rolls from 24 to 60 inches wide, depending on the model, across photo papers, fine art papers, canvas and poster stocks. Printing on your preferred papers shows the real color and finish." },
+        { "q": "What else needs to change?", "a": "Plan for trimming, mounting or framing, and for storing prints until they’re picked up. File intake and order handling change too if you start selling prints." },
+        { "q": "How do I evaluate costs?", "a": "Compare ink and media cost per print with what you pay outside labs or vendors today. Control over turnaround and in-house proofing are often the deciding factors." }
+      ]
+    },
+    "technical-cad": {
+      "page": "production",
+      "about": "technical and CAD printing",
+      "status": "draft",
+      "questions": [
+        { "q": "Which size and speed do I need?", "a": "Start with how many drawing sets you print and how large they are. The TC Series fits on a desk for occasional prints, the TM and TX Series suit regular technical work, and the TZ Series is built for large drawing sets printed fast." },
+        { "q": "Do I need built-in scanning?", "a": "If your team scans markups, as-builts or older drawings, a model with built-in scanning saves a trip to a separate scanner. The TZ Series offers this on its MFP model, and the TM Series has it as an option." },
+        { "q": "Which roll width makes sense?", "a": "Common widths are 24, 36 and 44 inches. Choose by the largest sheet you print regularly, and consider a second roll if you switch between paper types often." },
+        { "q": "What else needs to change?", "a": "Printing from the cloud, mobile devices or project software, plus tracking prints by project or department, can save real time. It helps to look at how drawings reach the printer today." },
+        { "q": "How do I evaluate costs?", "a": "Compare ink, paper and service with what you spend on outsourced prints and couriers. Quick local printing during project deadlines often saves more time than money." }
+      ]
+    }
+  }
+}
