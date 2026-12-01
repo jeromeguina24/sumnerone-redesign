@@ -23,7 +23,8 @@ export async function getAdminEmail(request: Request, env: Env): Promise<string 
   const token = request.headers.get("Cf-Access-Jwt-Assertion");
   if (!token) return null;
 
-  const issuer = env.ACCESS_TEAM_DOMAIN.replace(/\/$/, "");
+  // Accept the team domain with or without https:// and a trailing slash.
+  const issuer = `https://${env.ACCESS_TEAM_DOMAIN.trim().replace(/^https?:\/\//, "").replace(/\/+$/, "")}`;
   if (!jwks || jwksFor !== issuer) {
     jwks = createRemoteJWKSet(new URL(`${issuer}/cdn-cgi/access/certs`));
     jwksFor = issuer;
