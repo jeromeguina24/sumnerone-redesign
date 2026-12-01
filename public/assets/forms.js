@@ -29,7 +29,7 @@
   document.addEventListener("click", (e) => {
     const a = e.target.closest && e.target.closest('a[href="#contact"]');
     if (!a) return;
-    context = { page: currentPage(), cta: squash(a.textContent).slice(0, 120) };
+    context = { page: currentPage(), cta: squash(a.dataset.contextCta || a.textContent).slice(0, 120) };
     const chooser = a.closest("#chooser");
     if (chooser) {
       const cur = window.S1Chooser && window.S1Chooser.current;
