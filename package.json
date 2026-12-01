@@ -1,0 +1,24 @@
+{
+  "name": "sumnerone-site",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "SumnerOne website: static site plus form service, routing and admin dashboard on Cloudflare Workers.",
+  "scripts": {
+    "dev": "wrangler dev",
+    "db:migrate:local": "wrangler d1 migrations apply sumnerone-forms --local",
+    "db:migrate:remote": "wrangler d1 migrations apply sumnerone-forms --remote",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261129.1",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2",
+    "wrangler": "^4.170.0"
+  },
+  "dependencies": {
+    "jose": "^6.2.19"
+  }
+}

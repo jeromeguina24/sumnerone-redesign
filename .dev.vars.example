@@ -1,0 +1,13 @@
+# Copy to .dev.vars for local development. .dev.vars is git-ignored; never commit real secrets.
+
+# Turnstile's public test secret (always passes). Production uses `wrangler secret put TURNSTILE_SECRET_KEY`.
+TURNSTILE_SECRET_KEY=1x0000000000000000000000000000000AA
+
+# Any long random string. Production: `wrangler secret put IP_HASH_SALT`.
+IP_HASH_SALT=local-dev-salt-change-me
+
+# Leave empty locally: emails are printed to the terminal instead of sent.
+RESEND_API_KEY=
+
+# Lets you open /admin on localhost without Cloudflare Access. Local only; never set in production.
+DEV_ADMIN_EMAIL=you@example.com

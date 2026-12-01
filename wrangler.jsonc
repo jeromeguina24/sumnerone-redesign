@@ -1,0 +1,43 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "sumnerone-site",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-01",
+
+  // The static site. Files in /public are served directly; the Worker handles /api/*.
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS"
+  },
+
+  // Form submissions, notes and routing rules.
+  // Run `npx wrangler d1 create sumnerone-forms` once and paste the database_id it prints.
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "sumnerone-forms",
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "migrations"
+    }
+  ],
+
+  // Hourly check for submissions nobody has followed up on.
+  "triggers": { "crons": ["0 * * * *"] },
+
+  "observability": { "enabled": true },
+
+  // Non-secret settings. Secrets go in .dev.vars locally and `wrangler secret put` in production.
+  "vars": {
+    "SITE_URL": "http://localhost:8787",
+    // Turnstile's public test key (always passes). Replace with the real site key before launch.
+    "TURNSTILE_SITE_KEY": "1x00000000000000000000AA",
+    "EMAIL_FROM": "SumnerOne <no-reply@example.com>",
+    "DEFAULT_BRANCH": "Unassigned",
+    "DEFAULT_ASSIGNEE_EMAIL": "leads@example.com",
+    "ESCALATION_EMAIL": "sales-manager@example.com",
+    "ESCALATE_AFTER_BUSINESS_HOURS": "24",
+    // Cloudflare Access protects /admin and /api/admin in production (see docs/BACKEND.md).
+    "ACCESS_TEAM_DOMAIN": "",
+    "ACCESS_AUD": ""
+  }
+}
