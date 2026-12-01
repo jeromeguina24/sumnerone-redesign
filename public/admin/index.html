@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Submissions – SumnerOne Admin</title>
+<style>
+:root{
+  --navy:#00395C;--cyan:#00B3E0;--bg:#F0F4F8;--surface:#FFFFFF;--surface-2:#F7F9FB;--line:#DCE4EC;
+  --text:#1A2A3A;--muted:#5E7083;--heading:#00395C;--accent:#0077A3;--chip-bg:#E3F5FB;--chip-text:#00587F;
+  --btn-bg:#00395C;--btn-text:#FFFFFF;--danger:#B42318;--warn-bg:#FEF0C7;--warn-text:#93370D;--ok-bg:#DCFAE6;--ok-text:#067647;
+  --ui:"Aptos","Segoe UI","Calibri",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#071B2B;--surface:#0C2638;--surface-2:#10304A;--line:#1E4562;--text:#E6EEF5;--muted:#9DB0C2;--heading:#FFFFFF;
+  --accent:#00B3E0;--chip-bg:#0F3D58;--chip-text:#7FDCF5;--btn-bg:#00B3E0;--btn-text:#00263D;--danger:#FDA29B;
+  --warn-bg:#4E1D09;--warn-text:#FEC84B;--ok-bg:#053321;--ok-text:#75E0A7}}
+:root[data-theme="dark"]{
+  --bg:#071B2B;--surface:#0C2638;--surface-2:#10304A;--line:#1E4562;--text:#E6EEF5;--muted:#9DB0C2;--heading:#FFFFFF;
+  --accent:#00B3E0;--chip-bg:#0F3D58;--chip-text:#7FDCF5;--btn-bg:#00B3E0;--btn-text:#00263D;--danger:#FDA29B;
+  --warn-bg:#4E1D09;--warn-text:#FEC84B;--ok-bg:#053321;--ok-text:#75E0A7}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 var(--ui);-webkit-font-smoothing:antialiased}
+a{color:var(--accent)}
+button,input,select,textarea{font:inherit;color:inherit}
+header{background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.bar{max-width:1400px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.bar h1{margin:0;font-size:17px;color:var(--heading)}
+nav{display:flex;gap:4px}
+nav button{background:none;border:0;padding:8px 12px;border-radius:8px;font-weight:600;color:var(--muted);cursor:pointer}
+nav button[aria-selected="true"]{background:var(--chip-bg);color:var(--chip-text)}
+.me{margin-left:auto;color:var(--muted);font-size:13.5px}
+main{max-width:1400px;margin:0 auto;padding:24px}
+.filters{display:flex;gap:12px;flex-wrap:wrap;align-items:end;margin-bottom:16px}
+.filters label{display:flex;flex-direction:column;gap:4px;font-size:12.5px;font-weight:600;color:var(--muted)}
+input,select,textarea{background:var(--surface);border:1.5px solid var(--line);border-radius:8px;padding:8px 10px;min-height:38px}
+input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offset:1px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:0 14px;border-radius:8px;border:0;background:var(--btn-bg);color:var(--btn-text);font-weight:600;cursor:pointer;text-decoration:none}
+.btn-ghost{background:none;border:1.5px solid var(--line);color:var(--text)}
+.btn-danger{background:none;border:1.5px solid var(--line);color:var(--danger)}
+.counts{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.count{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:8px 14px;min-width:96px}
+.count b{display:block;font-size:22px;color:var(--heading);font-variant-numeric:tabular-nums}
+.count span{font-size:12.5px;color:var(--muted);text-transform:capitalize}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:20px;align-items:start}
+.layout.no-detail{grid-template-columns:minmax(0,1fr)}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);background:var(--surface-2);font-weight:700}
+tbody tr{cursor:pointer}
+tbody tr:hover{background:var(--surface-2)}
+tbody tr[aria-selected="true"]{background:var(--chip-bg)}
+td small{display:block;color:var(--muted)}
+.pill{display:inline-block;padding:2px 8px;border-radius:999px;font-size:12px;font-weight:700;background:var(--surface-2);color:var(--muted);white-space:nowrap}
+.pill.new{background:var(--warn-bg);color:var(--warn-text)}
+.pill.closed{background:var(--ok-bg);color:var(--ok-text)}
+.pill.esc{background:var(--danger);color:var(--surface)}
+.empty{padding:32px;text-align:center;color:var(--muted)}
+.pager{display:flex;justify-content:space-between;align-items:center;padding:10px 12px;color:var(--muted);font-size:13.5px}
+.detail{position:sticky;top:76px;max-height:calc(100vh - 100px);overflow:auto;padding:20px}
+.detail h2{margin:0 0 2px;font-size:19px;color:var(--heading)}
+.detail .sub{margin:0 0 16px;color:var(--muted);font-size:13.5px}
+.told{background:var(--chip-bg);color:var(--text);border-radius:8px;padding:10px 12px;margin:0 0 16px}
+.told b{display:block;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--chip-text)}
+dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:0 0 16px}
+dt{color:var(--muted);font-size:13px}
+dd{margin:0;overflow-wrap:anywhere}
+.msg{white-space:pre-wrap;background:var(--surface-2);border-radius:8px;padding:10px 12px;margin:0 0 16px}
+.edit{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 20px}
+.edit label{display:flex;flex-direction:column;gap:4px;font-size:12.5px;font-weight:600;color:var(--muted)}
+.edit .btn{grid-column:1/-1}
+h3{font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:0 0 8px}
+.notes{list-style:none;margin:0 0 12px;padding:0;display:flex;flex-direction:column;gap:8px}
+.notes li{border-left:3px solid var(--line);padding:2px 0 2px 10px}
+.notes li.system{color:var(--muted)}
+.notes small{display:block;color:var(--muted);font-size:12px}
+.note-form{display:flex;flex-direction:column;gap:8px}
+.note-form textarea{min-height:72px;resize:vertical}
+.close{float:right;background:none;border:0;color:var(--muted);font-size:20px;cursor:pointer;line-height:1}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--navy);color:#fff;padding:10px 16px;border-radius:8px;font-weight:600}
+.toast.err{background:var(--danger)}
+.rules-add{display:grid;grid-template-columns:repeat(6,minmax(0,1fr)) auto;gap:10px;align-items:end;padding:16px;border-top:1px solid var(--line)}
+.rules-add label{display:flex;flex-direction:column;gap:4px;font-size:12.5px;font-weight:600;color:var(--muted)}
+.hint{color:var(--muted);font-size:13.5px;margin:0 0 16px;max-width:80ch}
+.signin{max-width:520px;margin:80px auto;text-align:center}
+[hidden]{display:none!important}
+@media (max-width:1000px){.layout{grid-template-columns:1fr}.detail{position:static;max-height:none}.rules-add{grid-template-columns:1fr 1fr}.hide-sm{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <h1>SumnerOne Admin</h1>
+    <nav role="tablist" aria-label="Sections">
+      <button role="tab" id="tab-subs" aria-selected="true" aria-controls="view-subs">Submissions</button>
+      <button role="tab" id="tab-rules" aria-selected="false" aria-controls="view-rules">Routing rules</button>
+    </nav>
+    <span class="me" id="me"></span>
+  </div>
+</header>
+
+<main>
+  <div class="signin" id="signin" hidden>
+    <h2>Sign in required</h2>
+    <p>This page is for SumnerOne staff. Sign in through the company login and reload.</p>
+  </div>
+
+  <section id="view-subs" role="tabpanel" aria-labelledby="tab-subs" hidden>
+    <div class="counts" id="counts"></div>
+    <form class="filters" id="filters">
+      <label>Status
+        <select name="status">
+          <option value="">Open (not spam)</option><option value="new">New</option><option value="contacted">Contacted</option>
+          <option value="in_progress">In progress</option><option value="closed">Closed</option><option value="spam">Spam</option><option value="all">Everything</option>
+        </select></label>
+      <label>Type
+        <select name="type"><option value="">All types</option><option value="contact">Contact</option><option value="service">Service</option><option value="supplies">Supplies</option><option value="meter">Meter read</option></select></label>
+      <label>Search<input name="q" type="search" placeholder="Name, email, organization…"></label>
+      <a class="btn btn-ghost" id="export" href="/api/admin/export.csv">Export CSV</a>
+    </form>
+    <div class="layout no-detail" id="layout">
+      <div class="panel">
+        <table>
+          <thead><tr><th>Received</th><th>Type</th><th>From</th><th class="hide-sm">Routed to</th><th>Status</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+        <div class="empty" id="empty" hidden>Nothing here yet.</div>
+        <div class="pager"><span id="range"></span><span><button class="btn btn-ghost" id="prev">Previous</button> <button class="btn btn-ghost" id="next">Next</button></span></div>
+      </div>
+      <aside class="panel detail" id="detail" hidden aria-live="polite"></aside>
+    </div>
+  </section>
+
+  <section id="view-rules" role="tabpanel" aria-labelledby="tab-rules" hidden>
+    <p class="hint">Each new submission goes to the most specific matching rule. A blank column matches everything; a longer ZIP prefix beats a shorter one; ties go to the lower priority number. When nothing matches, it goes to the default inbox: <b id="default-inbox"></b>.</p>
+    <div class="panel">
+      <table>
+        <thead><tr><th>Form</th><th>Solution</th><th>ZIP starts with</th><th>Branch</th><th>Send to</th><th>Priority</th><th></th></tr></thead>
+        <tbody id="rule-rows"></tbody>
+      </table>
+      <form class="rules-add" id="rule-form">
+        <label>Form<select name="form_type"><option value="">Any</option><option value="contact">Contact</option><option value="service">Service</option><option value="supplies">Supplies</option><option value="meter">Meter read</option></select></label>
+        <label>Solution<select name="solution"><option value="">Any</option><option value="print">Print</option><option value="comms">Communications</option><option value="mail">Mail</option><option value="production">Production</option><option value="inplant">In-plant</option><option value="technology">Technology</option><option value="unsure">Not sure</option></select></label>
+        <label>ZIP starts with<input name="zip_prefix" inputmode="numeric" maxlength="5" placeholder="e.g. 63"></label>
+        <label>Branch<input name="branch" required maxlength="100"></label>
+        <label>Send to (email)<input name="assignee_email" type="email" required maxlength="200"></label>
+        <label>Priority<input name="priority" type="number" value="100" min="0" max="10000"></label>
+        <button class="btn" type="submit">Add rule</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<script>
+(function () {
+  "use strict";
+  const $ = (s, el) => (el || document).querySelector(s);
+  const el = (tag, attrs, ...kids) => {
+    const n = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs || {})) {
+      if (v == null || v === false) continue;
+      if (k === "class") n.className = v; else if (k.startsWith("on")) n.addEventListener(k.slice(2), v); else n.setAttribute(k, v);
+    }
+    for (const kid of kids.flat()) if (kid != null && kid !== false) n.append(kid instanceof Node ? kid : String(kid));
+    return n;
+  };
+  const TYPE = { contact: "Contact", service: "Service", supplies: "Supplies", meter: "Meter read" };
+  const STATUS = { new: "New", contacted: "Contacted", in_progress: "In progress", closed: "Closed", spam: "Spam" };
+  const fmt = (iso) => new Date(iso).toLocaleString(undefined, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
+
+  async function api(path, opts) {
+    const res = await fetch("/api/admin" + path, Object.assign({ credentials: "same-origin", headers: { Accept: "application/json" } }, opts || {}));
+    if (res.status === 401) { showSignin(); throw new Error("Sign in required."); }
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) throw new Error(data.error || "Request failed (" + res.status + ").");
+    return data;
+  }
+  const send = (path, method, body) => api(path, { method, headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(body) });
+
+  function toast(msg, isErr) {
+    const t = el("div", { class: "toast" + (isErr ? " err" : ""), role: "status" }, msg);
+    document.body.append(t);
+    setTimeout(() => t.remove(), 3000);
+  }
+  function showSignin() { $("#signin").hidden = false; $("#view-subs").hidden = true; $("#view-rules").hidden = true; }
+
+  /* ---------- Tabs ---------- */
+  const tabs = [$("#tab-subs"), $("#tab-rules")];
+  function selectTab(t) {
+    tabs.forEach((b) => { const on = b === t; b.setAttribute("aria-selected", on); $("#" + b.getAttribute("aria-controls")).hidden = !on; });
+    if (t.id === "tab-rules") loadRules(); else loadList();
+  }
+  tabs.forEach((b) => b.addEventListener("click", () => selectTab(b)));
+
+  /* ---------- Submissions list ---------- */
+  const PAGE = 50;
+  let offset = 0, selected = null;
+  const filters = $("#filters");
+  function query() {
+    const p = new URLSearchParams();
+    for (const k of ["status", "type", "q"]) { const v = filters.elements[k].value.trim(); if (v) p.set(k, v); }
+    return p;
+  }
+  let debounce;
+  filters.addEventListener("input", () => { clearTimeout(debounce); debounce = setTimeout(() => { offset = 0; loadList(); }, 250); });
+  filters.addEventListener("submit", (e) => e.preventDefault());
+
+  async function loadList() {
+    const p = query();
+    $("#export").href = "/api/admin/export.csv" + (p.toString() ? "?" + p : "");
+    p.set("limit", PAGE); p.set("offset", offset);
+    let data;
+    try { data = await api("/submissions?" + p); } catch (e) { return toast(e.message, true); }
+    const counts = Object.fromEntries(data.counts.map((c) => [c.status, c.n]));
+    $("#counts").replaceChildren(...["new", "contacted", "in_progress", "closed"].map((s) =>
+      el("div", { class: "count" }, el("b", null, counts[s] || 0), el("span", null, STATUS[s]))));
+    $("#rows").replaceChildren(...data.items.map((r) => el("tr", {
+        tabindex: "0", "aria-selected": r.id === selected ? "true" : "false",
+        onclick: () => openDetail(r.id), onkeydown: (e) => { if (e.key === "Enter") openDetail(r.id); },
+      },
+      el("td", null, fmt(r.created_at)),
+      el("td", null, TYPE[r.type] || r.type, r.solution ? el("small", null, r.solution) : null),
+      el("td", null, r.organization, el("small", null, r.name + " · " + r.email)),
+      el("td", { class: "hide-sm" }, r.assignee || "—", el("small", null, r.branch || "")),
+      el("td", null, el("span", { class: "pill " + r.status }, STATUS[r.status]), r.escalated_at && r.status === "new" ? el("span", { class: "pill esc", title: "Escalated: no follow-up" }, " overdue") : null),
+    )));
+    $("#empty").hidden = data.items.length > 0;
+    $("#range").textContent = data.total ? (offset + 1) + "–" + (offset + data.items.length) + " of " + data.total : "";
+    $("#prev").disabled = offset === 0;
+    $("#next").disabled = offset + PAGE >= data.total;
+  }
+  $("#prev").onclick = () => { offset = Math.max(0, offset - PAGE); loadList(); };
+  $("#next").onclick = () => { offset += PAGE; loadList(); };
+
+  /* ---------- Detail ---------- */
+  async function openDetail(id) {
+    selected = id;
+    if (location.hash.slice(1) !== id) history.replaceState(null, "", "#" + id);
+    let s;
+    try { s = await api("/submissions/" + id); } catch (e) { return toast(e.message, true); }
+    const d = $("#detail");
+    const rows = [["Email", el("a", { href: "mailto:" + s.email }, s.email)], ["Phone", s.phone ? el("a", { href: "tel:" + s.phone }, s.phone) : null],
+      ["ZIP", s.zip], ["Solution", s.solution], ["Branch", s.branch], ["Received", fmt(s.created_at)],
+      ...Object.entries(s.details).map(([k, v]) => [k, v]),
+      ["Came from", s.context.page ? s.context.page + (s.context.cta ? " — “" + s.context.cta + "”" : "") : null],
+      ["Reference", s.id.slice(0, 8).toUpperCase()]].filter((r) => r[1]);
+    const statusSel = el("select", { name: "status" }, ...Object.entries(STATUS).map(([v, t]) => el("option", { value: v, selected: v === s.status ? "" : null }, t)));
+    const assignee = el("input", { name: "assignee", type: "email", value: s.assignee || "" });
+    const noteBox = el("textarea", { "aria-label": "Add a note", placeholder: "Add a note (called them, sent a quote…)" });
+    d.replaceChildren(
+      el("button", { class: "close", "aria-label": "Close", onclick: closeDetail }, "×"),
+      el("h2", null, s.organization),
+      el("p", { class: "sub" }, s.name + " · " + (TYPE[s.type] || s.type)),
+      s.context.chooserAnswer ? el("p", { class: "told" }, el("b", null, "They told us"), "“" + s.context.chooserAnswer + "”") : null,
+      el("dl", null, ...rows.flatMap(([k, v]) => [el("dt", null, k), el("dd", null, v)])),
+      s.message ? el("p", { class: "msg" }, s.message) : null,
+      el("form", { class: "edit", onsubmit: async (e) => {
+          e.preventDefault();
+          try { await send("/submissions/" + s.id, "PATCH", { status: statusSel.value, assignee: assignee.value }); toast("Saved."); openDetail(s.id); loadList(); }
+          catch (err) { toast(err.message, true); }
+        } },
+        el("label", null, "Status", statusSel), el("label", null, "Assigned to", assignee), el("button", { class: "btn", type: "submit" }, "Save")),
+      el("h3", null, "Activity"),
+      el("ul", { class: "notes" }, ...s.notes.map((n) => el("li", { class: n.author === "system" ? "system" : "" }, n.body, el("small", null, n.author + " · " + fmt(n.created_at))))),
+      el("form", { class: "note-form", onsubmit: async (e) => {
+          e.preventDefault();
+          if (!noteBox.value.trim()) return;
+          try { await send("/submissions/" + s.id + "/notes", "POST", { body: noteBox.value }); openDetail(s.id); }
+          catch (err) { toast(err.message, true); }
+        } }, noteBox, el("button", { class: "btn btn-ghost", type: "submit" }, "Add note")),
+    );
+    d.hidden = false;
+    $("#layout").classList.remove("no-detail");
+    loadList(); // re-render so the open row is highlighted
+  }
+  function closeDetail() {
+    selected = null;
+    history.replaceState(null, "", location.pathname);
+    $("#detail").hidden = true;
+    $("#layout").classList.add("no-detail");
+    loadList();
+  }
+
+  /* ---------- Routing rules ---------- */
+  async function loadRules() {
+    let data;
+    try { data = await api("/rules"); } catch (e) { return toast(e.message, true); }
+    $("#default-inbox").textContent = data.defaults.assignee + " (" + data.defaults.branch + ")";
+    $("#rule-rows").replaceChildren(...(data.items.length ? data.items.map((r) => el("tr", { style: "cursor:default" },
+      el("td", null, r.form_type ? TYPE[r.form_type] : "Any"), el("td", null, r.solution || "Any"), el("td", null, r.zip_prefix || "Any"),
+      el("td", null, r.branch), el("td", null, r.assignee_email), el("td", null, r.priority),
+      el("td", null, el("button", { class: "btn btn-danger", onclick: async () => {
+        if (!confirm("Delete this rule?")) return;
+        try { await api("/rules/" + r.id, { method: "DELETE" }); loadRules(); } catch (e) { toast(e.message, true); }
+      } }, "Delete")),
+    )) : [el("tr", null, el("td", { colspan: "7", class: "empty" }, "No rules yet. Everything goes to the default inbox."))]));
+  }
+  $("#rule-form").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const f = e.target;
+    const body = Object.fromEntries(new FormData(f));
+    body.priority = Number(body.priority) || 100;
+    try { await send("/rules", "POST", body); f.reset(); loadRules(); toast("Rule added."); } catch (err) { toast(err.message, true); }
+  });
+
+  /* ---------- Start ---------- */
+  api("/me").then((me) => {
+    $("#me").textContent = "Signed in as " + me.email;
+    selectTab(tabs[0]);
+    const id = location.hash.slice(1);
+    if (/^[0-9a-f-]{36}$/.test(id)) openDetail(id);
+  }).catch(() => {});
+})();
+</script>
+</body>
+</html>
