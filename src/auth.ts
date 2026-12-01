@@ -1,6 +1,16 @@
 import { createRemoteJWKSet, jwtVerify } from "jose";
 import type { Env } from "./types";
 
+export function readCookie(request: Request, name: string): string | null {
+  const header = request.headers.get("Cookie");
+  if (!header) return null;
+  for (const part of header.split(";")) {
+    const eq = part.indexOf("=");
+    if (eq > 0 && part.slice(0, eq).trim() === name) return part.slice(eq + 1).trim() || null;
+  }
+  return null;
+}
+
 let jwks: ReturnType<typeof createRemoteJWKSet> | null = null;
 let jwksFor = "";
 
@@ -20,7 +30,10 @@ export async function getAdminEmail(request: Request, env: Env): Promise<string 
   }
 
   if (!env.ACCESS_TEAM_DOMAIN || !env.ACCESS_AUD) return null; // fail closed when not configured
-  const token = request.headers.get("Cf-Access-Jwt-Assertion");
+  // Access adds the header on paths its application covers. On other paths of the same
+  // host (e.g. /api/admin when only /admin is protected) the browser still sends the
+  // CF_Authorization cookie, which holds the same signed token.
+  const token = request.headers.get("Cf-Access-Jwt-Assertion") ?? readCookie(request, "CF_Authorization");
   if (!token) return null;
 
   // Accept the team domain with or without https:// and a trailing slash.
