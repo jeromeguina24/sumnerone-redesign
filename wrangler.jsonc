@@ -29,7 +29,7 @@
 	},
 	// Non-secret settings. Secrets go in .dev.vars locally and `wrangler secret put` in production.
 	"vars": {
-		"SITE_URL": "http://localhost:8787",
+		"SITE_URL": "https://sumnerone-site.sumnerone-redesign.workers.dev",
 		// Production Turnstile site key. Local dev overrides it with the test key in .dev.vars.
 		"TURNSTILE_SITE_KEY": "0x4AAAAAAGbXfFYfN-HngBgV",
 		"EMAIL_FROM": "SumnerOne <no-reply@example.com>",
