@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { readCookie } from "../src/auth";
 import { businessMsBetween, pickRoute } from "../src/routing";
 import type { RoutingRule } from "../src/types";
 import { validateSubmission } from "../src/validate";
@@ -104,5 +105,17 @@ describe("businessMsBetween", () => {
   });
   it("is zero over a weekend", () => {
     expect(businessMsBetween(new Date("2026-11-28T08:00:00Z"), new Date("2026-11-29T20:00:00Z"))).toBe(0);
+  });
+});
+
+describe("readCookie", () => {
+  const req = (cookie?: string) => new Request("https://x.test/", cookie ? { headers: { Cookie: cookie } } : {});
+  it("finds the Access cookie among others", () => {
+    expect(readCookie(req("a=1; CF_Authorization=tok.en.sig; b=2"), "CF_Authorization")).toBe("tok.en.sig");
+  });
+  it("returns null when missing or empty", () => {
+    expect(readCookie(req(), "CF_Authorization")).toBeNull();
+    expect(readCookie(req("CF_Authorization="), "CF_Authorization")).toBeNull();
+    expect(readCookie(req("XCF_Authorization=zzz"), "CF_Authorization")).toBeNull();
   });
 });
