@@ -890,6 +890,20 @@ main section{scroll-margin-top:90px}
 .ca-benefits li::before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 4px var(--chip-bg)}
 @media (max-width:1023px){.ab-timeline{grid-template-columns:1fr;gap:28px}}
 
+.hts-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.hts-two .pd-stepc,.hts-practices .pd-stepc{display:flex;flex-direction:column}
+.hts-practices{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.hts-practices .pd-stepc{padding:22px}
+.hts-practices .pd-stepc-n{font-size:38px}
+.hts-checks{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.hts-checks li{position:relative;padding:18px 20px 18px 52px;background:var(--surface);border:1px solid var(--line);border-radius:12px;font-size:16.5px;line-height:1.5;color:var(--heading)}
+.hts-checks li::before{content:"";position:absolute;left:20px;top:21px;width:18px;height:18px;border-radius:50%;background:var(--cyan) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/12px no-repeat}
+.cm-orgs li{font-size:15.5px;padding:10px 16px;background:var(--surface)}
+.im-more{margin-top:auto;padding-top:16px}
+.im-soon{margin:auto 0 0;padding-top:16px;font-family:var(--ui);font-weight:700;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+@media (max-width:1200px){.hts-practices{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:1023px){.hts-two,.hts-checks{grid-template-columns:1fr}.hts-practices{grid-template-columns:1fr}}
+
 /* ===== Forms (contact + customer center) ===== */
 :root{--danger:#B42318;--ok:#067647}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--danger:#FDA29B;--ok:#75E0A7}}
@@ -1106,6 +1120,8 @@ html.s1d-open,html.s1d-open body{overflow:hidden}
                 <a class="row" href="#about-sumnerone"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18.5 14a6 6 0 0 1 3 6"/></svg></span><span><span class="row-title">About SumnerOne</span><span class="row-sub">Our history, independence and values</span></span></a>
                 <a class="row" href="#locations"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span><span><span class="row-title">Locations</span><span class="row-sub">Find an office near you</span></span></a>
                 <a class="row" href="#careers"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg></span><span><span class="row-title">Careers</span><span class="row-sub">Open roles and life at SumnerOne</span></span></a>
+                <a class="row" href="#community"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg></span><span><span class="row-title">Community</span><span class="row-sub">How our offices give back locally</span></span></a>
+                <a class="row" href="#impact"><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg></span><span><span class="row-title">Our Impact</span><span class="row-sub">PrintReleaf and Print Pawsitive</span></span></a>
               </div>
             </div>
           </div>
@@ -1278,7 +1294,7 @@ html.s1d-open,html.s1d-open body{overflow:hidden}
     </div>
   </section>
 
-  <section class="pillars" id="hear-to-serve" aria-labelledby="pil-h">
+  <section class="pillars" id="how-we-listen" aria-labelledby="pil-h">
     <div class="wrap">
       <p class="slash">How every engagement runs</p>
       <h2 id="pil-h" class="h-display">We listen first. It changes what we recommend.</h2>
@@ -3168,6 +3184,138 @@ html.s1d-open,html.s1d-open body{overflow:hidden}
   </section>
 </main>
 
+<main class="pd-view hts-view" id="hts-view" hidden aria-labelledby="hts-view-h">
+  <section class="pd-hero">
+    <div class="wrap pd-hero-in">
+      <div>
+        <p class="slash">Our service philosophy</p>
+        <h1 id="hts-view-h" class="h-display">Hear to Serve™</h1>
+        <p class="lead">A customer service philosophy built on listening, leadership and follow-through.</p>
+        <p class="wp-lead2">It describes how a family-led company with more than 70 years of history listens, responds, trains leaders, supports customers and keeps improving. We share it publicly so you can see the service standard we’re working toward.</p>
+        <div class="hero-ctas"><a class="btn btn-solid btn-lg" href="#hts-practices">See the five practices <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="text-link" href="#how-we-work">How we work <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      </div>
+      <div class="pd-env ab-panel"><p class="pd-env-title">What it comes down to</p><ul><li><b>People</b> who listen.</li><li><b>Technology</b> that lasts.</li><li><b>Service</b> that stays.</li></ul><p class="pd-env-foot">When everything works, people can.</p></div>
+    </div>
+  </section>
+  <section class="pd-sec" id="hts-means" aria-labelledby="hts-means-h">
+    <div class="wrap">
+      <p class="pd-eyebrow"><span class="pd-eyebrow-n">1 / 6</span>The philosophy</p>
+      <div class="pd-head"><h2 id="hts-means-h" class="h-display">What Hear to Serve™ means.</h2><p class="pd-intro">Two connected ideas. The name is a play on “here to serve”: showing up matters, and hearing first changes what service feels like.</p></div>
+      <div class="hts-two"><article class="pd-stepc"><p class="pd-label">Hear</p><h3>Listening comes first.</h3><p>Before recommendations, escalation paths or assumptions, we work to understand what’s happening in your environment and why it matters to the people doing the work. You should feel heard clearly, respectfully and consistently.</p></article><article class="pd-stepc"><p class="pd-label">To Serve</p><h3>Listening should lead somewhere.</h3><p>You can expect clear communication, steady follow-through and people who stay engaged until things work. Service is the outcome.</p></article></div>
+    </div>
+  </section>
+  <section class="pd-sec pd-sec--warm" id="hts-why" aria-labelledby="hts-why-h">
+    <div class="wrap">
+      <p class="pd-eyebrow"><span class="pd-eyebrow-n">2 / 6</span>Why this matters at SumnerOne</p>
+      <div class="pd-head"><h2 id="hts-why-h" class="h-display">Trust outlasts technology.</h2><p class="pd-intro">We’ve been family-led for more than 70 years, with roots in military service across several generations of the Sumner family. Hear to Serve™ gave a name to values we already held: listen carefully, respond honestly, stay involved and take care of people over the long term. Technology and expectations change. The importance of trust doesn’t.</p></div>
+      
+    </div>
+  </section>
+  <section class="pd-sec pd-sec--mist" id="hts-expect" aria-labelledby="hts-expect-h">
+    <div class="wrap">
+      <p class="pd-eyebrow"><span class="pd-eyebrow-n">3 / 6</span>What customers should experience</p>
+      <div class="pd-head"><h2 id="hts-expect-h" class="h-display">Reliability is technical. Feeling supported is human.</h2><p class="pd-intro">Uptime matters. You also remember how a problem felt: whether you were listened to, whether updates were clear and whether ownership stayed consistent. We call that <b>emotional uptime</b>, and it’s the difference between a vendor and a trusted partner.</p></div>
+      <ul class="hts-checks"><li>Clear explanations without unnecessary jargon</li><li>Service teams that stay engaged until issues are resolved</li><li>Honest communication when timelines change</li><li>Recommendations grounded in the realities of your environment</li><li>Follow-up after major issues</li><li>People who understand that downtime affects real teams, real deadlines and real pressure</li></ul><div class="pd-callout"><p><b>Technology matters.</b> People experience the service around it.</p></div>
+    </div>
+  </section>
+  <section class="pd-sec" id="hts-practices" aria-labelledby="hts-practices-h">
+    <div class="wrap">
+      <p class="pd-eyebrow"><span class="pd-eyebrow-n">4 / 6</span>Active listening training</p>
+      <div class="pd-head"><h2 id="hts-practices-h" class="h-display">We train listening the same way we train technical expertise.</h2><p class="pd-intro">Every associate takes active listening training built around five practices. Some parts of Hear to Serve™ are well established and others are still evolving. The goal is consistency over time.</p></div>
+      <div class="hts-practices"><article class="pd-stepc"><p class="pd-stepc-n">01</p><h3>Gift of Presence</h3><p>Be fully present before trying to solve anything. Phones away, attention focused, listening with care.</p></article><article class="pd-stepc"><p class="pd-stepc-n">02</p><h3>Human Bridge</h3><p>Understand the person behind the issue, not only the technical symptom.</p></article><article class="pd-stepc"><p class="pd-stepc-n">03</p><h3>Power of the Pause</h3><p>Take time to understand before reacting. The best solutions usually come from hearing the whole problem first.</p></article><article class="pd-stepc"><p class="pd-stepc-n">04</p><h3>Impact of Being Heard</h3><p>Make sure people know their concerns landed. Being heard makes people more willing to speak up next time.</p></article><article class="pd-stepc"><p class="pd-stepc-n">05</p><h3>Close the Loop</h3><p>Follow up clearly, even when the answer is complicated or imperfect. Trust grows when communication continues after the first conversation.</p></article></div>
+    </div>
+  </section>
+  <section class="pd-sec pd-sec--warm" id="hts-inside" aria-labelledby="hts-inside-h">
+    <div class="wrap">
+      <p class="pd-eyebrow"><span class="pd-eyebrow-n">5 / 6</span>How we build it</p>
+      <div class="pd-head"><h2 id="hts-inside-h" class="h-display">Our people get the same listening we promise you.</h2><p class="pd-intro">Hear to Serve™ is built into leadership development, communication training and our internal operating rhythms.</p></div>
+      <div class="pd-stepgrid"><article class="pd-stepc"><p class="pd-label">Leadership development</p><h3>It starts internally.</h3><p>Managers across SumnerOne and Production Print Solutions (PPS) take structured leadership development in communication, coaching, accountability and building trust. Groups mix leaders from different departments and regions, because culture is built through repeated behaviors.</p></article><article class="pd-stepc"><p class="pd-label">Hear Me Out sessions</p><h3>Open listening forums.</h3><p>Optional, conversational sessions where associates speak candidly about what’s working, what’s in the way and what needs to improve. Leaders then share de-identified summaries in three parts:</p><ul class="pd-tags"><li>You Said</li><li>We Heard</li><li>We’re Doing</li></ul></article><article class="pd-stepc"><p class="pd-label">The foundation</p><h3>Ideal Team Player.</h3><p>A shared framework that shapes hiring, development, coaching and leadership conversations. Technical expertise matters. How people work together matters too.</p><ul class="pd-tags"><li>Humble</li><li>Hungry</li><li>People Smart</li></ul></article></div>
+    </div>
+  </section>
+  <section class="pi-faq" id="hts-faq" aria-labelledby="hts-faq-h">
+    <div class="wrap">
+      <div><p class="slash">6 / 6 · Questions</p><h2 id="hts-faq-h" class="h-display">Questions you should be able to ask.</h2></div>
+      <div class="pi-faq-list"><details><summary>Is Hear to Serve™ a customer service program?<svg class="pm" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>It’s broader than that. It’s an operating philosophy that shapes how we train leaders, communicate internally, support customers and build long-term relationships.</p></details><details><summary>How does this relate to technical expertise?<svg class="pm" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Technical reliability is the foundation. Hear to Serve™ shapes how that expertise is delivered and how communication feels throughout the relationship.</p></details><details><summary>What does “emotional uptime” mean?<svg class="pm" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>That you feel informed, supported and heard throughout the relationship, especially when systems are down or deadlines are tight.</p></details><details><summary>Is this connected to employee training?<svg class="pm" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>Yes. Active listening, leadership development and communication practices are part of how we build it internally.</p></details><details><summary>Why publish this publicly?<svg class="pm" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>You deserve to see how your partners think about service, communication, leadership and trust.</p></details></div>
+    </div>
+  </section>
+  <section class="pd-final" aria-labelledby="hts-final-h">
+    <div class="wrap pd-final-in">
+      <div><p class="slash pd-hero-slash">Still building. Intentionally.</p><h2 id="hts-final-h" class="h-display">Built in steady steps.</h2><p>We’re working to be a company that listens carefully, communicates clearly and stays engaged when things get difficult. Hear to Serve™ is the standard we’re working to deliver.</p></div>
+      <div class="ab-final-ctas"><a class="btn btn-cyan btn-lg" href="#contact">Talk to someone who listens first <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    </div>
+  </section>
+</main>
+
+<main class="pd-view cm-view" id="cm-view" hidden aria-labelledby="cm-view-h">
+  <section class="pd-hero">
+    <div class="wrap pd-hero-in">
+      <div>
+        <p class="slash">Our communities</p>
+        <h1 id="cm-view-h" class="h-display">Supporting the communities that support us.</h1>
+        <p class="lead">Every SumnerOne office is part of the community it serves.</p>
+        <p class="wp-lead2">We support local nonprofits, volunteer, sponsor education and help organizations grow, because strong communities build stronger businesses.</p>
+        <div class="hero-ctas"><a class="btn btn-solid btn-lg" href="#cm-orgs">Who we support <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="text-link" href="#impact">Our impact <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      </div>
+      <div class="pd-env ab-panel"><p class="pd-env-title">How we show up</p><ul><li><b>Volunteering</b> across our offices</li><li><b>Mentoring</b> and education</li><li><b>Local events</b> and sponsorships</li><li><b>Partnerships</b> with nonprofits</li></ul></div>
+    </div>
+  </section>
+  <section class="pd-sec" id="cm-people" aria-labelledby="cm-people-h">
+    <div class="wrap">
+      <p class="pd-eyebrow"><span class="pd-eyebrow-n">1 / 2</span>Our people make the difference</p>
+      <div class="pd-head"><h2 id="cm-people-h" class="h-display">Giving back is part of who we are.</h2><p class="pd-intro">Community involvement isn’t a corporate initiative here. Across our locations, our people volunteer, mentor, take part in local events and support the organizations that make their communities stronger.</p></div>
+      
+    </div>
+  </section>
+  <section class="pd-sec pd-sec--warm" id="cm-orgs" aria-labelledby="cm-orgs-h">
+    <div class="wrap">
+      <p class="pd-eyebrow"><span class="pd-eyebrow-n">2 / 2</span>Proud partners across the Midwest</p>
+      <div class="pd-head"><h2 id="cm-orgs-h" class="h-display">Supporting organizations that make an impact.</h2><p class="pd-intro">We partner with nonprofits, schools, healthcare organizations, youth programs and community groups across the Midwest, with a focus on local needs.</p></div>
+      <ul class="pd-tags cm-orgs"><li>Cardinals Care</li><li>Ronald McDonald House</li><li>Big Brothers Big Sisters of KC</li><li>Friends of Kids with Cancer</li><li>St. Elizabeth’s Hall</li><li>Nonprofit Services Center</li><li>Support Dogs</li><li>Adopt a Family</li><li>The Salvation Army</li></ul>
+    </div>
+  </section>
+  <section class="pd-final" aria-labelledby="cm-final-h">
+    <div class="wrap pd-final-in">
+      <div><p class="slash pd-hero-slash">70+ years in our communities</p><h2 id="cm-final-h" class="h-display">Supporting communities across the Midwest for more than 70 years.</h2><p>Every office is part of its neighborhood. Find the team near you.</p></div>
+      <div class="ab-final-ctas"><a class="btn btn-cyan btn-lg" href="#locations">Find your local office <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn-line-light btn-lg" href="#careers">Join our team</a></div>
+    </div>
+  </section>
+</main>
+
+<main class="pd-view im-view" id="im-view" hidden aria-labelledby="im-view-h">
+  <section class="pd-hero">
+    <div class="wrap pd-hero-in">
+      <div>
+        <p class="slash">Our impact</p>
+        <h1 id="im-view-h" class="h-display">Business should leave the world better than it found it.</h1>
+        <p class="lead">Every organization can make a difference.</p>
+        <p class="wp-lead2">We focus ours on three areas that reflect our values, and we’re building ways for customers to make a positive impact through the work they already do.</p>
+        <div class="hero-ctas"><a class="btn btn-solid btn-lg" href="#im-programs">See our programs <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="text-link" href="#community">Our communities <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      </div>
+      <div class="pd-env ab-panel"><p class="pd-env-title">Where we focus</p><ul><li><b>Protecting</b> natural resources</li><li><b>Honoring</b> service</li><li><b>Creating change</b> through everyday work</li></ul></div>
+    </div>
+  </section>
+  <section class="pd-sec pd-sec--warm" id="im-programs" aria-labelledby="im-programs-h">
+    <div class="wrap">
+      <p class="pd-eyebrow"><span class="pd-eyebrow-n">1 / 2</span>How we’re creating impact</p>
+      <div class="pd-head"><h2 id="im-programs-h" class="h-display">The work you do every day can make a lasting difference.</h2></div>
+      <div class="hts-two"><article class="pd-stepc"><p class="pd-label">For our planet</p><h3>PrintReleaf</h3><p>Your paper use is measured automatically and matched with certified global reforestation projects, helping your organization offset its environmental impact and support healthy forests.</p><a class="text-link im-more" href="https://www.sumnerone.com/impact/printreleaf" target="_blank" rel="noopener">Learn more about PrintReleaf <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg><span class="sr-only"> (opens sumnerone.com in a new tab)</span></a></article><article class="pd-stepc"><p class="pd-label">For those who served</p><h3>Print Pawsitive</h3><p>Our newest impact initiative, built on partnerships with organizations that train and place service dogs with veterans. Customers will support veterans through the business they already do with us.</p><p class="im-soon">Coming soon</p></article></div>
+    </div>
+  </section>
+  <section class="pd-sec" id="im-why" aria-labelledby="im-why-h">
+    <div class="wrap">
+      <p class="pd-eyebrow"><span class="pd-eyebrow-n">2 / 2</span>Why we give back</p>
+      <div class="pd-head"><h2 id="im-why-h" class="h-display">Service has been part of our story from the beginning.</h2><p class="pd-intro">We’re inspired by our founders’ values, including veterans who understood what it means to serve something greater than themselves. That’s why we’re building partnerships that let customers do good through the work they already do.</p></div>
+      <a class="btn btn-ghost btn-lg" href="#about-sumnerone">Explore our legacy <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </section>
+  <section class="pd-final" aria-labelledby="im-final-h">
+    <div class="wrap pd-final-in">
+      <div><p class="slash pd-hero-slash">Ready to create lasting impact?</p><h2 id="im-final-h" class="h-display">Make everyday business a force for good.</h2><p>Partner with SumnerOne and put your printing to work for the planet and for those who served.</p></div>
+      <div class="ab-final-ctas"><a class="btn btn-cyan btn-lg" href="#contact">Start the conversation <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    </div>
+  </section>
+</main>
+
 <footer class="footer" id="about">
   <div class="wrap">
     <div class="foot-grid">
@@ -3175,7 +3323,7 @@ html.s1d-open,html.s1d-open body{overflow:hidden}
       <div class="foot-col"><h3>Solutions</h3><ul><li><a href="#workplace-print-plans">Workplace Print Plans</a></li><li><a href="#campaign-print-studio">Campaign Print Studio</a></li><li><a href="#print-document">Print &amp; Document</a></li><li><a href="#production-industrial">Production &amp; Industrial</a></li><li><a href="#mailing-distribution">Mailing &amp; Distribution</a></li><li><a href="#technology-cybersecurity">Technology &amp; Cybersecurity</a></li></ul></div>
       <div class="foot-col"><h3>Industries</h3><ul><li><a href="#education">Education</a></li><li><a href="#healthcare">Healthcare</a></li><li><a href="#financial-professional">Financial &amp; Professional</a></li><li><a href="#public-sector">Public Sector</a></li><li><a href="#commercial-enterprise">Commercial / Enterprise</a></li></ul></div>
       <div class="foot-col"><h3>Answers &amp; Advice</h3><ul><li><a href="#resources">How We Think</a></li><li><a href="#comparisons">Comparisons</a></li><li><a href="#buying-guides">Buying Guides</a></li><li><a href="#faqs">FAQs / Articles</a></li></ul></div>
-      <div class="foot-col"><h3>About</h3><ul><li><a href="#customer-stories">Customer Stories</a></li><li><a href="#about-sumnerone">About SumnerOne</a></li><li><a href="#how-we-work">How We Work</a></li><li><a href="#hear-to-serve">Hear to Serve™</a></li><li><a href="#locations">Locations</a></li><li><a href="#careers">Careers</a></li><li><a href="#customer-center">Customer Center</a></li></ul></div>
+      <div class="foot-col"><h3>About</h3><ul><li><a href="#customer-stories">Customer Stories</a></li><li><a href="#about-sumnerone">About SumnerOne</a></li><li><a href="#how-we-work">How We Work</a></li><li><a href="#hear-to-serve">Hear to Serve™</a></li><li><a href="#locations">Locations</a></li><li><a href="#careers">Careers</a></li><li><a href="#community">Community</a></li><li><a href="#impact">Our Impact</a></li><li><a href="#customer-center">Customer Center</a></li></ul></div>
     </div>
     <div class="foot-base"><span>© 2026 SumnerOne. All rights reserved.</span><nav aria-label="Legal"><a href="#privacy">Privacy</a><a href="#terms">Terms</a><a href="#accessibility">Accessibility</a></nav></div>
   </div>
@@ -3511,6 +3659,9 @@ window.S1Chooser=(function(){
     {key:'how-we-work',el:document.getElementById('hw-view'),title:'How We Work | Independent Technology Recommendations | SumnerOne',desc:'Six steps from first conversation to long-term support: how SumnerOne listens, recommends, implements and stays with you.'},
     {key:'locations',el:document.getElementById('lo-view'),title:'Locations | 10 SumnerOne Offices Across the Midwest',desc:'Find your local SumnerOne office in Missouri, Kansas, Oklahoma or Arkansas, with addresses, phone numbers and directions.'},
     {key:'careers',el:document.getElementById('ca-view'),title:'Careers at SumnerOne | Build a Career That Makes an Impact',desc:'Explore careers at SumnerOne: culture, growth, benefits and current job openings across the Midwest.'},
+    {key:'hear-to-serve',el:document.getElementById('hts-view'),title:'Hear to Serve™ | Our Customer Service Philosophy | SumnerOne',desc:'Hear to Serve™ is SumnerOne’s customer service philosophy: listening first, clear communication, follow-through and the five practices every associate learns.'},
+    {key:'community',el:document.getElementById('cm-view'),title:'Our Communities | SumnerOne',desc:'How SumnerOne offices support the Midwest communities they serve, through volunteering, mentoring, sponsorships and nonprofit partners.'},
+    {key:'impact',el:document.getElementById('im-view'),title:'Our Impact | PrintReleaf & Print Pawsitive | SumnerOne',desc:'SumnerOne’s impact programs: PrintReleaf reforestation for the paper you use, and Print Pawsitive, supporting service dogs for veterans.'},
     {key:'customer-center',el:document.getElementById('cc-view'),title:'Customer Center: Service, Supplies & Meter Reads – SumnerOne',desc:'Request service, order toner and supplies, or submit a meter read for your SumnerOne equipment.'},
     {key:'office-copiers',el:document.getElementById('oc-view'),title:'Office Copiers & All-in-Ones – SumnerOne'},
     {key:'mailing-distribution',el:document.getElementById('md-view'),title:'Mailing & Distribution – SumnerOne'},
