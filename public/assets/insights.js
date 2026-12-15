@@ -118,6 +118,13 @@
     const btn = e.target.closest(".s1d-q");
     if (!btn) return;
     const open = btn.getAttribute("aria-expanded") !== "true";
+    if (open) {
+      // Keep one answer open at a time: fold any other open question first.
+      list.querySelectorAll('.s1d-q[aria-expanded="true"]').forEach((other) => {
+        other.setAttribute("aria-expanded", "false");
+        document.getElementById(other.getAttribute("aria-controls")).hidden = true;
+      });
+    }
     btn.setAttribute("aria-expanded", String(open));
     document.getElementById(btn.getAttribute("aria-controls")).hidden = !open;
     if (open) track("question", { question: Number(btn.dataset.i) });
