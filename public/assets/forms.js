@@ -9,6 +9,7 @@
     "pd-view": "print-document", "cc-view": "customer-center",
     "ind-view": "industries", "edu-view": "education", "hc-view": "healthcare", "ps-view": "professional-services",
     "pub-view": "public-sector-nonprofit", "cb-view": "commercial-business",
+    "sr-view": "student-readiness", "ec-view": "educator-capacity", "ir-view": "institutional-reach", "ig-view": "information-governance",
   };
   const PAGE_SOLUTION = {
     "production-industrial": "production", "mailing-distribution": "mail", "technology-cybersecurity": "technology",
