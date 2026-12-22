@@ -5,7 +5,7 @@
   // Which solution each site view or Start Here problem points to.
   const VIEW_KEYS = {
     top: "home", "pi-view": "production-industrial", "oc-view": "office-copiers", "md-view": "mailing-distribution",
-    "tc-view": "technology-cybersecurity", "sh-view": "start-here-print", "wp-view": "workplace-print-plans",
+    "tc-view": "technology-cybersecurity", "sh-view": "start-here-print", "wp-view": "workplace-print-plans", "cps-view": "campaign-print-studio",
     "pd-view": "print-document", "cc-view": "customer-center",
     "ind-view": "industries", "edu-view": "education", "hc-view": "healthcare", "ps-view": "professional-services",
     "pub-view": "public-sector-nonprofit", "cb-view": "commercial-business",
@@ -13,7 +13,7 @@
   };
   const PAGE_SOLUTION = {
     "production-industrial": "production", "mailing-distribution": "mail", "technology-cybersecurity": "technology",
-    "print-document": "print", "office-copiers": "print", "workplace-print-plans": "print", "start-here-print": "print",
+    "print-document": "print", "office-copiers": "print", "workplace-print-plans": "print", "start-here-print": "print", "campaign-print-studio": "comms",
   };
   const STEM_SOLUTION = { print: "print", comms: "comms", mail: "mail", tech: "technology", inplant: "inplant", prod: "production", unsure: "unsure" };
   const HASH_TYPE = { "service-requests": "service", "order-supplies": "supplies", "meter-reads": "meter", "customer-center": "service" };
