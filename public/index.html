@@ -122,56 +122,52 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .p-start .panel-inner{grid-template-columns:1fr}
 .start-head h2{font-family:var(--display);font-size:36px;line-height:1.1;font-weight:700;color:var(--heading);margin:0 0 6px;letter-spacing:-.01em}
 .start-head p{margin:0;color:var(--muted)}
-/* Start Here chooser */
-.p-start .panel-inner{gap:24px}
-.p-start .panel-inner[data-view="open"] .start-head{display:none}
+/* Start Here chooser (journeys -> choices -> where we'd start) */
+.p-start .panel-inner{gap:20px}
+.shm-eyebrow{margin:0 0 6px;font-family:var(--ui);font-weight:700;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
 .start-head h2{font-size:42px}
-.chooser-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
-.stem-card{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:14px;text-align:left;background:var(--surface-2);border:1px solid var(--line);border-radius:14px;padding:18px 18px 14px;min-height:172px;transition:transform .2s ease,opacity .2s ease,border-color .2s ease,box-shadow .2s ease}
-.stem-card .stem{font-family:var(--ui);font-size:17px;font-weight:600;line-height:1.35;color:var(--heading);min-height:6.8em}
-.stem-card .tail{color:var(--muted);font-weight:500;transition:opacity .16s ease}
-.stem-card .tail.fade{opacity:0}
-.stem-card.speaking .tail{color:var(--accent)}
-.stem-card .meta{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13.5px;color:var(--muted)}
-.stem-card .go{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--surface);color:var(--heading);border:1px solid var(--line)}
-.stem-card:hover .go{background:var(--navy);color:#fff;border-color:var(--navy)}
-.stem-card.unsure{grid-column:span 2;background:var(--navy);border-color:var(--navy)}
-.stem-card.unsure .stem{color:#fff;font-weight:500;min-height:0}
-.stem-card.unsure .meta{color:#B9D3E3}
-.stem-card.unsure .go{background:var(--cyan);border-color:var(--cyan);color:#00263D}
-@media (hover:hover){
-  .chooser-grid:has(.stem-card:hover) .stem-card:not(:hover){opacity:.55}
-  .stem-card:hover{transform:translateY(-2px);border-color:var(--cyan);box-shadow:var(--shadow)}
-}
-.chooser-grid:has(.stem-card:focus-visible) .stem-card:not(:focus-visible){opacity:.55}
-.chooser-open{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:48px;align-items:start}
+.shm-shell{display:grid;grid-template-columns:minmax(300px,.92fr) minmax(0,1.5fr);background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.shm-menu{display:grid;gap:6px;align-content:start;padding:14px;background:var(--surface-2);border-right:1px solid var(--line)}
+.shm-journey{display:grid;grid-template-columns:28px minmax(0,1fr) 14px;align-items:center;gap:12px;width:100%;padding:13px;text-align:left;border:1px solid transparent;border-radius:10px;color:var(--heading);transition:background .15s,border-color .15s}
+@media (hover:hover){.shm-journey:hover{background:var(--surface);border-color:var(--line)}.shm-choice:hover{background:var(--chip-bg);border-color:var(--accent)}}
+.shm-journey[aria-expanded="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+.shm-journey svg{width:24px;height:24px;color:var(--accent)}
+.shm-journey[aria-expanded="true"] svg{color:#7FDCF5}
+.shm-journey small{display:block;margin-bottom:3px;font-family:var(--ui);font-weight:700;font-size:11.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--accent)}
+.shm-journey[aria-expanded="true"] small{color:#7FDCF5}
+.shm-journey strong{display:block;font-family:var(--ui);font-size:16px;line-height:1.3;font-weight:600}
+.shm-journey .shm-chev{font-size:22px;line-height:1;opacity:.7}
+.shm-panel{padding:28px;min-width:0}
+.shm-welcome{display:grid;align-content:center;min-height:100%;padding:24px 14px}
+.shm-welcome .shm-line{width:42px;height:4px;background:var(--cyan);border-radius:2px;margin-bottom:18px}
+.shm-welcome h3,.shm-panel h3{margin:6px 0 12px;font-family:var(--display);font-size:32px;line-height:1.12;color:var(--heading)}
+.shm-welcome p{margin:0;max-width:46ch;color:var(--muted);font-size:16.5px}
+.shm-panel h3:focus{outline:none}
+.shm-prompt{margin:0 0 12px;font-size:15px;color:var(--muted)}
+.shm-choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.shm-choice{position:relative;display:flex;flex-direction:column;gap:5px;min-height:96px;padding:14px 34px 14px 14px;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:10px;color:var(--heading);transition:background .15s,border-color .15s}
+.shm-choice strong{font-family:var(--ui);font-size:15.5px;line-height:1.25}
+.shm-choice span:not(.shm-go){font-size:14px;line-height:1.4;color:var(--muted)}
+.shm-choice .shm-go{position:absolute;right:12px;top:14px;color:var(--accent)}
+.shm-choice[aria-pressed="true"]{background:var(--chip-bg);border-color:var(--accent)}
+.shm-choice[aria-pressed="true"]{box-shadow:inset 3px 0 0 var(--accent)}
+.shm-answer{margin-top:16px;padding:18px 20px;border-left:4px solid var(--cyan);border-radius:0 10px 10px 0;background:var(--warm)}
+.shm-answer:empty{display:none}
+.shm-answer .shm-eyebrow{margin-bottom:6px}
+.shm-answer p:not(.shm-eyebrow){margin:0 0 14px;font-size:16px;line-height:1.55;color:var(--text)}
+.shm-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
+.shm-actions .btn{gap:8px}
+.shm-link{display:inline-flex;align-items:center;gap:6px;font-family:var(--ui);font-weight:600;font-size:14.5px;color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.shm-link:hover{color:var(--heading)}
+.shm-branch{display:flex;flex-wrap:wrap;gap:10px 20px;margin-top:16px}
+.shm-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px}
+.shm-foot p{margin:0;font-size:15px;color:var(--muted)}
+.shm-foot div{display:flex;flex-wrap:wrap;gap:10px 22px}
 .back{font-family:var(--ui);font-weight:600;font-size:15px;color:var(--accent);min-height:40px;display:inline-flex;align-items:center;gap:6px}
 .back:hover{text-decoration:underline}
-.open-stem{font-family:var(--ui);font-size:28px;line-height:1.2;font-weight:700;color:var(--heading);margin:4px 0 16px;max-width:30ch}
-.open-stem:focus,.sentence:focus{outline:none}
-.endings{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.ending{display:block;width:100%;text-align:left;padding:13px 14px;border-bottom:1px solid var(--line);font-size:17px;line-height:1.4;color:var(--text);transition:background .15s ease}
-.ending .ghost{color:var(--muted);margin-right:2px}
-.ending:hover{background:var(--surface-2);color:var(--heading)}
-.ending:hover .ghost{color:var(--cyan)}
-.sentence{font-family:var(--ui);font-size:26px;line-height:1.28;font-weight:700;color:var(--heading);margin:4px 0 22px;max-width:36ch}
-.sentence .muted-stem{color:var(--muted);font-weight:500}
-.reframe{border-left:3px solid var(--cyan);padding:2px 0 2px 18px;margin:0 0 26px;max-width:62ch}
-.reframe-label{font-family:var(--ui);font-weight:700;font-size:13.5px;color:var(--muted);margin:0 0 4px}
-.reframe p:last-child{margin:0;font-size:17px;color:var(--text)}
-.unsure-note{margin:0 0 22px;max-width:56ch;color:var(--text);font-size:17px}
-.result-actions{display:flex;flex-wrap:wrap;gap:10px}
-.result-actions .btn{gap:8px}
-.offsite-note{font-size:13.5px;color:var(--muted);margin:8px 0 0}
-.deeper{display:inline-flex;align-items:center;min-height:40px;margin-top:12px;color:var(--muted);font-size:15px;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--line)}
-.deeper:hover{color:var(--accent);text-decoration-color:var(--accent)}
-.others-label{font-family:var(--ui);font-weight:700;font-size:13.5px;color:var(--muted);margin:10px 0 10px}
-.chips{display:flex;flex-direction:column;gap:6px}
-.chip{text-align:left;padding:10px 14px;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--surface);font-size:14.5px;line-height:1.35;color:var(--text)}
-.chip:hover{border-color:var(--cyan);color:var(--heading)}
-::view-transition-group(*){animation-duration:.34s;animation-timing-function:cubic-bezier(.2,.7,.2,1)}
+.shm-back{display:none}
 @media (min-width:1024px){.panel{max-height:calc(100dvh - 77px - env(safe-area-inset-top,0px));overflow-y:auto;overscroll-behavior:contain}}
-@media (prefers-reduced-motion:reduce){.stem-card,.stem-card .tail,.ending{transition:none}}
+@media (prefers-reduced-motion:reduce){.shm-journey,.shm-choice{transition:none}}
 
 /* lists of rows */
 .p-solutions .panel-inner{grid-template-columns:260px 1fr}
@@ -423,17 +419,18 @@ main section{scroll-margin-top:90px}
   .start-head h2{font-family:var(--ui);font-size:19px;line-height:1.3}
   .start-head p{font-size:15px}
   .sol-grid,.sol-new,.ind-grid,.ans-grid,.about-grid{grid-template-columns:1fr;gap:2px}
-  .chooser-grid{grid-template-columns:1fr;gap:8px;padding:0 4px}
-  .stem-card{min-height:0;flex-direction:row;align-items:center;padding:14px 16px}
-  .stem-card .stem{min-height:0;font-size:16px}
-  .stem-card .meta .label{display:none}
-  .stem-card.unsure{grid-column:auto}
-  .chooser-open{grid-template-columns:1fr;gap:20px;padding:0 8px}
-  .open-stem{font-size:21px}
-  .sentence{font-size:20px}
-  .ending{font-size:16px;padding:12px 8px}
-  .reframe p:last-child,.unsure-note{font-size:16px}
-  .result-actions .btn{flex:1 1 100%;justify-content:center}
+  .shm-shell{display:block;border-radius:12px}
+  .shm-menu{border-right:0;padding:8px}
+  .shm-journey{padding:12px}
+  .shm-shell.selected .shm-menu{display:none}
+  .shm-panel{padding:16px}
+  .shm-panel:has(.shm-welcome){display:none}
+  .shm-back{display:inline-flex;margin:-6px 0 8px}
+  .shm-panel h3{font-size:24px}
+  .shm-choices{grid-template-columns:1fr}
+  .shm-choice{min-height:0}
+  .shm-actions .btn{flex:1 1 100%;justify-content:center}
+  .shm-foot{padding:4px 12px 0}
   .side-list{border-left:0;padding-left:0;border-top:1px solid var(--line);padding-top:8px}
   .mobile-ctas{display:flex !important;gap:10px;padding:20px}
   .mobile-ctas .btn{flex:1;justify-content:center}
@@ -1091,10 +1088,11 @@ html.s1d-open,html.s1d-open body{overflow:hidden}
           <div class="panel p-start" id="p-start">
             <div class="panel-inner" data-view="grid">
               <div class="start-head">
-                <h2>Which of these sounds most like what’s going on?</h2>
-                <p>Start with the thought that feels closest. We’ll help you get warmer from there.</p>
+                <p class="shm-eyebrow">Start here</p>
+                <h2>What sounds like your situation?</h2>
+                <p>Choose what’s on your mind. We’ll help you find a place to start.</p>
               </div>
-              <div id="chooser" aria-live="polite"></div>
+              <div id="chooser"></div>
             </div>
           </div>
         </li>
@@ -4037,189 +4035,132 @@ html.s1d-open,html.s1d-open body{overflow:hidden}
 <script>
 /* Start Here chooser: stems → endings → result */
 window.S1Chooser=(function(){
-  const OFF={
-    WPP:{n:"Workplace Print Plans",h:"#workplace-print-plans"},
-    CPS:{n:"Campaign Print Studio",h:"#campaign-print-studio"},
-    MD:{n:"Mailing & Distribution",h:"#mailing-distribution"},
-    CYB:{n:"Cybersecurity",h:"#cybersecurity"},
-    MIT:{n:"Managed IT",h:"#managed-it"},
-    FTL:{n:"Fractional Technology Leadership",h:"https://techleadership.sumnerone.com",ext:"techleadership.sumnerone.com"},
-    SC:{n:"Outcomes Scorecard",h:"https://outcomes.sumnerone.com",ext:"outcomes.sumnerone.com",cta:"Build your Outcomes Scorecard"},
-    IPOP:{n:"In-Plant Outcomes Program",h:"https://outcomes.sumnerone.com",ext:"outcomes.sumnerone.com"},
-    PIP:{n:"Production & Industrial Print",h:"#production-industrial"},
-    PIS:{n:"Production & Industrial Support",h:"#production-support"}
+  /* Where each answer sends people. Hash links stay on site; http links open in a new tab. */
+  const R={
+    "wpp-compare":"#wp-compare","wpp-core":"#wp-card-core","wpp-connected":"#wp-card-connected",
+    "print-detail":"#start-here-print","secure-print":"#pd-security",
+    "cps":"#campaign-print-studio",
+    "mail":"#mailing-distribution","mail-postage":"#md-postage","mail-fold":"#md-inserting","mail-production":"#md-production",
+    "mail-integrity":"#md-software","mail-inbound":"#md-inbound","mail-lockers":"#md-packages",
+    "production":"#production-industrial","production-support":"#pi-support","production-finishing":"#pi-finishing",
+    "inplant-program":"https://outcomes.sumnerone.com","tech":"https://techleadership.sumnerone.com",
+    "contact":"#contact","portfolio":"#print-document","support":"#customer-center"
   };
-  const MOD={
-    KWR:{n:"Keep Work Running",h:"#keep-work-running"},
-    MEDC:{n:"Make Every Dollar Count",h:"#every-dollar-count"},
-    PYCT:{n:"Print You Can Trust",h:"#print-you-can-trust"},
-    RTPWM:{n:"Reach the People Who Matter",h:"#reach-the-people"},
-    ITB:{n:"IT Built for What’s Next",h:"#it-built-for-whats-next"},
-    KPR:{n:"Keep Production Running",h:"#keep-production-running"},
-    IPF:{n:"How in-plants prove their value",h:"https://outcomes.sumnerone.com",ext:true}
+  const ICON={
+    print:'<rect x="5" y="9" width="14" height="9" rx="2"/><path d="M8 9V4h8v5M8 15h8v6H8zM16 12h1"/>',
+    comms:'<path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6M9 16h6"/>',
+    mail:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/>',
+    prod:'<path d="M3 21V9l6 4V9l6 4V4h5v17zM7 17h1m4 0h1m4 0h1"/>',
+    inplant:'<path d="m12 3 9 5-9 5-9-5zM3 12l9 5 9-5M3 16l9 5 9-5"/>',
+    tech:'<path d="M12 3 4 6v6c0 5 4 8 8 10 4-2 8-5 8-10V6zM9 12l2 2 4-5"/>'
   };
-  const STEMS=[
-    {id:"print",stem:"Our everyday print is harder and more expensive than it should be",c:[
-      ["because we keep needing service","WPP","KWR","Repeat service calls often point to the structure around the fleet, not just the technician. The useful question is whether the environment is designed to keep work moving."],
-      ["because our agreement no longer fits the way we work","WPP","KWR","Most agreements are sized to the day they were signed. Your business keeps changing; the agreement usually does not."],
-      ["because the bills are impossible to make sense of","WPP","MEDC","Lease, service, click charges, supplies and overages often arrive in pieces. If nobody can see the whole number, nobody can manage it."],
-      ["because we have too many devices and no clear plan","WPP","MEDC","Device sprawl usually happens one reasonable decision at a time. The fix starts with seeing the environment as one system."],
-      ["because we are approaching renewal and do not want to repeat the same thing","WPP","KWR","Renewal is the rare moment when you can change the structure, not just replace the equipment."],
-      ["because printers are on our network and nobody really owns the risk","WPP","PYCT","Printers store documents, sit on the network and are easy to overlook. Governance matters as much as the hardware."]]},
-    {id:"comms",stem:"We need our physical communications to work harder",c:[
-      ["because digital alone is not reaching everyone","CPS","RTPWM","Physical communication earns its place when it reaches people digital channels miss or reinforces a message that matters."],
-      ["because it takes too long to get from idea to finished piece","CPS","RTPWM","Most delays sit in the handoffs between writing, design, approval, data and production. Shortening the chain often matters more than press speed."],
-      ["because every department creates things differently","CPS","RTPWM","Without shared templates and guardrails, every new piece starts from scratch and every new person reinvents the process."],
-      ["because we cannot tell what actually got a response","CPS","RTPWM","If attribution is not planned before production, there is usually nothing meaningful to measure after the piece lands."],
-      ["because we want to bring more campaign work in-house","CPS","RTPWM","The decision is not only about cost per piece. Speed, control, personalization and repeatability can matter just as much."]]},
-    {id:"mail",stem:"Our mail operation is creating too much friction",c:[
-      ["because we really hate our postage meter service","MD",null,"A small mailing setup should be boring in the best possible way: predictable, supported and easy to use."],
-      ["because postage and handling cost more than they should","MD",null,"The first useful step is separating postage cost from process cost. They are often treated as one problem when they are not."],
-      ["because address quality and software issues keep creating rework","MD",null,"Bad data multiplies downstream: more returns, more manual work and more postage spent on pieces that never had a chance."],
-      ["because we run high-volume mail and need the operation to move faster","MD",null,"At high volume, small workflow inefficiencies become labor, postage and throughput problems very quickly."],
-      ["because we sort, scan or process huge mail volumes and need industrial-scale help","MD",null,"At industrial volume, the right question is usually not which machine to buy. It is where throughput, data capture, labor or uptime is constraining the operation."]]},
-    {id:"tech",stem:"Our technology environment is making us nervous",c:[
-      ["because cybersecurity is honestly freaking us out","CYB","ITB","That feeling usually means nobody has the full picture yet. The first useful step is seeing the environment clearly enough to prioritize the real risks."],
-      ["because we have new security or compliance requirements to meet","CYB","ITB",null],
-      ["because we keep reacting instead of planning","FTL","ITB","Constant firefighting is usually a leadership and prioritization problem before it is a tooling problem."],
-      ["because we need executive-level IT guidance without hiring a full-time CIO","FTL","ITB",null],
-      ["because too much depends on one person who knows how everything works","MIT","ITB","When one person holds the map, every vacation and every resignation becomes an operational risk."],
-      ["because infrastructure, cloud and modernization decisions are piling up","FTL","ITB",null]]},
-    {id:"inplant",stem:"Our in-house print shop needs to prove — or grow — its value",c:[
-      ["because it keeps having to justify why it exists","SC","IPF","Shops asked to defend themselves are usually measured on cost alone. The work they make possible rarely gets counted."],
-      ["because it gets compared with outside printers on price alone","SC","IPF","Price per piece leaves out turnaround, control, institutional knowledge and the work no outside provider would prioritize."],
-      ["because departments are sending work out that we could do","IPOP","IPF","Work often leaves because people do not know what the shop can do, or because asking feels harder than ordering somewhere else."],
-      ["because we could take on far more than people ask us to","IPOP","IPF",null],
-      ["because too much knowledge lives in a few people","IPOP","IPF","The risk is not only retirement. It is undocumented know-how. Turning tacit knowledge into repeatable process is how the value survives."]]},
-    {id:"prod",stem:"Our production operation cannot afford surprises",c:[
-      ["because another unplanned shutdown would hurt","PIS","KPR","Production uptime is mostly decided before anything breaks: parts on hand, response expectations, operator readiness and escalation paths."],
-      ["because we are getting office-style service terms for production-critical equipment","PIS","KPR","Office service assumes a device can wait. Production service has to start from the cost of being down."],
-      ["because equipment is running past its best years","PIP","KPR",null],
-      ["because we have more work than we can finish on time","PIP","KPR","Missed deadlines often trace back to prepress, finishing or scheduling. More press speed only helps if the press is actually the bottleneck."],
-      ["because we cannot see where jobs get stuck","PIP","KPR","Without workflow visibility, late work is often discovered only when somebody asks where it is."],
-      ["because skilled operators are getting harder to find and keep",null,"KPR",null]]},
-    {id:"unsure",stem:"I know something needs to change, but I’m not sure where to start",unsure:true}
+  const PRINT_GUIDE=["print-detail","See also: Start Here: Print"];
+  const TALK=["contact","See also: Talk to SumnerOne"];
+  const PIP=["production","See also: Production & Industrial Print"];
+  const J=[
+    {id:"print",tag:"Everyday print",t:"Our printing is more of a hassle than it should be.",extra:["print-detail","See the full print guide"],o:[
+      ["service","Breakdowns & service","Things keep breaking or taking too long to fix.","We’d look at recurring failures, service history and how long people wait for a working printer. Core may fit straightforward needs. Connected is worth exploring when IT is regularly involved.",["wpp-compare","Compare Core and Connected"],PRINT_GUIDE],
+      ["cost","Total cost","We think we’re spending too much on printing.","We’d look at equipment, actual usage, supplies, service and outside printing together. Complete is worth exploring when you need visibility across departments or locations. Core may fit simpler needs.",["wpp-compare","Compare Workplace Print Plans"],PRINT_GUIDE],
+      ["billing","Confusing bills","The charges are hard to understand.","We’d start with what you’re being charged for and why it changes. Core is a useful starting point when straightforward printing and pricing matter most.",["wpp-core","Explore Core"],PRINT_GUIDE],
+      ["security","IT & security","We’re not sure our printers are secure.","We’d look at the path a print job takes, device settings, how settings change over time, access and printed documents. Connected is a starting point. Complete may fit when broader oversight matters.",["wpp-connected","Explore Connected"],["secure-print","See also: Secure print"]],
+      ["agreement","Contract problems","Our workplace has changed. Our contract hasn’t.","We’d look at your equipment, actual usage, service coverage and agreement terms to understand what still fits. No single plan is the automatic answer.",["contact","Talk about your contract"],PRINT_GUIDE],
+      ["trust","A trusted partner","We just want a partner we can trust.","Tell us what hasn’t been working and what you expect from a print partner. We can talk through how much help you want.",["contact","Talk to SumnerOne"],PRINT_GUIDE]]},
+    {id:"comms",tag:"Communications",t:"Our printed communications need to work harder.",o:[
+      ["everyday","Everyday materials","We want our flyers, handouts and invitations to look better.","Start with the materials your team already makes. Easy Start is about doing more with everyday color printing.",["cps","Explore Easy Start"],["cps","See also: Campaign Print Studio"]],
+      ["important","Important communications","Our proposals, recruiting or donor materials need to stand out.","Look at quality, finishing, timing and the work your team needs to control. Elevate is a more deliberate departmental print capability.",["cps","Explore Elevate"],["cps","See also: Campaign Print Studio"]],
+      ["outsource","Outside printing","We spend too much time or money sending jobs out.","Compare recurring jobs, outside costs, turnaround, quality and staff capacity before deciding what to bring in-house. Easy Start and Elevate are different ways to begin.",["cps","Explore Campaign Print Studio"],TALK],
+      ["shared","Printing for other teams","Other departments are starting to rely on us for print.","If your team is becoming a shared print service, the next question is who owns job intake, priorities, costs and delivery.",["inplant-program","Explore the In-Plant Outcomes Program"],["cps","See also: Campaign Print Studio"]]]},
+    {id:"mail",tag:"Mail",t:"Our mail operation needs to run better.",o:[
+      ["postage","Postage & shipping","Mailing and shipping take too much time or cost too much.","Look at your mix of letters, parcels, carriers and how people process shipments.",["mail-postage","Explore postage & shipping"],["mail","See also: Mailing & Distribution"]],
+      ["fold","Folding & inserting","Preparing envelopes takes too much manual work.","Start with volumes, envelope sizes, inserts and the jobs that need the most hands-on time.",["mail-fold","Explore folding & inserting"],["mail","See also: Mailing & Distribution"]],
+      ["production","High-volume mail","We need to get large mail jobs out reliably.","Look at job volumes, deadlines, throughput, verification and production bottlenecks.",["mail-production","Explore production mail"],PIP],
+      ["integrity","Mail accuracy","We need better address quality or confidence in what gets mailed.","Review address data, job tracking and how you verify the right pieces go to the right recipients.",["mail-integrity","Explore mail software & integrity"],["mail","See also: Mailing & Distribution"]],
+      ["inbound","Incoming mail & packages","Receiving, sorting and delivering items is a hassle.","Look at how items arrive, who receives them and how they are tracked or picked up.",["mail-inbound","Explore inbound mail & packages"],["mail-lockers","See also: Packages & lockers"]]]},
+    {id:"prod",tag:"Commercial production print",t:"Our production can’t afford surprises.",o:[
+      ["uptime","Reliability & service","Breakdowns and service delays put jobs at risk.","Start with the equipment, recurring faults, service coverage and the production jobs affected.",["production-support","Explore production service & support"],PIP],
+      ["capacity","Capacity & new work","We need to produce more or take on different jobs.","Look at the work you want to run, job mix, volumes and where current equipment limits you.",["production","Explore production & industrial print"],TALK],
+      ["quality","Color & quality","We need more consistent results or better output.","Review substrates, color expectations, repeatability and the quality your customers need.",["production","Explore production & industrial print"],TALK],
+      ["finishing","Finishing bottlenecks","Printing isn’t the slow part anymore.","Look at the steps after printing, manual handling, finishing equipment and how jobs move through the shop.",["production-finishing","Explore finishing options"],PIP],
+      ["workflow","Workflow & labor","Too many steps or touchpoints slow jobs down.","Review job intake, prepress, scheduling, production and finishing to see where work gets held up.",["contact","Talk about your production workflow"],PIP]]},
+    {id:"inplant",tag:"In-plant print",t:"We need to show the value of our in-house print shop.",o:[
+      ["value","Show our value","Leadership needs to understand what our print center contributes.","Start with the work your operation supports, the costs and turnaround you can measure, and the outcomes departments care about.",["inplant-program","Explore the In-Plant Outcomes Program"],PIP],
+      ["workflow","Improve how work gets done","We need better workflows, capacity or turnaround.","Look at job intake, demand, staffing, production and delivery before deciding what to change.",["inplant-program","Explore the In-Plant Outcomes Program"],PIP],
+      ["investment","Make the next investment","We need to decide what equipment or capability comes next.","Start with the jobs your organization needs and the evidence for a change in equipment, finishing or workflow.",["production","Explore production & industrial print"],["inplant-program","See also: In-Plant Outcomes Program"]],
+      ["start","Build a shared print service","We’re considering a print center for multiple departments.","Think through who would submit work, set priorities, manage capacity and own delivery. We can discuss what a shared operation might look like.",["contact","Talk about an in-house print center"],["inplant-program","See also: In-Plant Outcomes Program"]]]},
+    {id:"tech",tag:"Technology & security",t:"Our technology is getting harder to manage.",o:[
+      ["leadership","Technology direction","We need experienced guidance on technology decisions.","Talk through priorities, ownership, budgets and decisions that need CIO-level perspective.",["tech","Explore Fractional Technology Leadership"],TALK],
+      ["cyber","Cybersecurity","We need a clearer picture of our risks and priorities.","Consider the broader technology and information risks, who owns them and where experienced security leadership could help.",["tech","Explore Fractional Technology Leadership"],TALK],
+      ["ai","AI & change","We’re trying to make good decisions about AI and new technology.","Start with the work you want to improve, your data, risks and the decisions your team needs to make.",["tech","Explore Fractional Technology Leadership"],TALK],
+      ["vendors","Vendors & investment","We need help making sense of systems, vendors and spending.","Review the decisions coming up, responsibilities and how technology supports your organization’s needs.",["tech","Explore Fractional Technology Leadership"],TALK],
+      ["print","Printers on our network","Our concern is specifically printers, scanners or print security.","Print-specific configuration, access and support are a different conversation from organization-wide IT strategy.",["secure-print","Explore print security"],PRINT_GUIDE]]}
   ];
 
   const root=document.getElementById('chooser');
   const inner=root.closest('.panel-inner');
   const panel=root.closest('.panel');
-  const reduced=matchMedia('(prefers-reduced-motion: reduce)');
   const narrow=matchMedia('(max-width:1023px)');
-  const st={view:'grid',stem:null,comp:null};
-  const byId=id=>STEMS.find(s=>s.id===id);
+  const st={j:null,opt:null};
+  const byId=id=>J.find(x=>x.id===id);
   const esc=s=>String(s).replace(/[&<>"]/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[ch]));
-  const ARROW='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
-  const BACK='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>';
-  const EXT='<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>';
-  const go_=`<span class="go" aria-hidden="true">${ARROW}</span>`;
-  const linkAttrs=o=>o.ext?`href="${o.h}" target="_blank" rel="noopener"`:`href="${o.h}"`;
+  const ARROW='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+  const EXT='<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>';
+  const BACK='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>';
   let rendering=false;
 
-  function cardHTML(s){
-    const vt=`style="view-transition-name:sc-${s.id}"`;
-    if(s.unsure) return `<button class="stem-card unsure" data-stem="${s.id}" ${vt}><span class="stem">${esc(s.stem)}</span><span class="meta"><span class="label">A few quick questions instead</span>${go_}</span></button>`;
-    return `<button class="stem-card" data-stem="${s.id}" ${vt} aria-label="${esc(s.stem)}…"><span class="stem">${esc(s.stem)}<span class="tail" aria-hidden="true">…</span></span><span class="meta"><span class="label">See what sounds closest</span>${go_}</span></button>`;
+  function a([key,label],cls){
+    const href=R[key]; const ext=/^https?:/.test(href);
+    const host=ext?href.replace(/^https?:\/\//,''):'';
+    const ctx=href==='#contact'?` data-context-cta="Start Here: ${esc(label)}"`:'';
+    return ext
+      ?`<a class="${cls}" href="${href}" target="_blank" rel="noopener">${esc(label)} ${EXT}<span class="sr-only"> (opens ${host} in a new tab)</span></a>`
+      :`<a class="${cls}" href="${href}"${ctx}>${esc(label)} ${ARROW}</a>`;
   }
-  function othersHTML(s){
-    return `<aside class="others"><p class="others-label">Or start from</p><div class="chips">`+
-      STEMS.filter(o=>o.id!==s.id).map(o=>`<button class="chip" data-stem="${o.id}" style="view-transition-name:sc-${o.id}">${esc(o.stem)}${o.unsure?'':'…'}</button>`).join('')+
-      `</div></aside>`;
+  function menuHTML(){
+    return `<div class="shm-menu" role="group" aria-label="Starting points">`+J.map(j=>
+      `<button class="shm-journey" data-j="${j.id}" aria-expanded="${st.j===j.id}" aria-controls="shm-panel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[j.id]}</svg><span><small>${esc(j.tag)}</small><strong>${esc(j.t)}</strong></span><span class="shm-chev" aria-hidden="true">›</span></button>`).join('')+`</div>`;
   }
-  function render(){
+  function panelHTML(){
+    const j=st.j&&byId(st.j);
+    if(!j) return `<div class="shm-welcome"><div class="shm-line"></div><h3>What would you like to make easier?</h3><p>Pick the situation that sounds most familiar. We’ll show you a few possible next steps.</p></div>`;
+    return `<button class="back shm-back" data-act="menu">${BACK} All starting points</button>`+
+      `<p class="shm-eyebrow">${esc(j.tag)}</p><h3 id="ch-h" class="open-stem" tabindex="-1">${esc(j.t)}</h3><p class="shm-prompt">What’s behind it?</p>`+
+      `<div class="shm-choices">`+j.o.map(o=>`<button class="shm-choice" data-o="${o[0]}" aria-pressed="${st.opt===o[0]}"><strong>${esc(o[1])}</strong><span>${esc(o[2])}</span><span class="shm-go" aria-hidden="true">→</span></button>`).join('')+`</div>`+
+      `<div class="shm-answer" aria-live="polite">${answerHTML(j)}</div>`+
+      `<div class="shm-branch">${a(["contact","Rather talk it through?"],"shm-link")}${j.extra?a(j.extra,"shm-link"):''}</div>`;
+  }
+  function answerHTML(j){
+    const o=st.opt&&j.o.find(x=>x[0]===st.opt); if(!o) return '';
+    return `<p class="sentence" hidden>${esc(j.t)} ${esc(o[1])}: ${esc(o[2])}</p><p class="shm-eyebrow">Where we’d start</p><p>${esc(o[3])}</p>`+
+      `<div class="shm-actions">${a(o[4],"btn btn-solid")}${a(o[5],"shm-link")}</div>`;
+  }
+  function render(focus){
     rendering=true;
-    inner.dataset.view=st.view;
-    if(st.view==='grid'){
-      root.innerHTML=`<div class="chooser-grid">${STEMS.map(cardHTML).join('')}</div>`;
-    } else {
-      const s=byId(st.stem); let b='';
-      if(st.comp===null){
-        b+=`<button class="back" data-act="grid">${BACK} All starting points</button>`;
-        b+=`<h3 id="ch-h" class="open-stem" tabindex="-1">${esc(s.stem)}${s.unsure?'':'…'}</h3>`;
-        if(s.unsure){
-          b+=`<p class="unsure-note">Tell us a little about what feels hardest right now, and we’ll point you toward a useful place to start.</p>
-              <div class="result-actions"><a class="btn btn-solid" href="#contact">Talk it through with SumnerOne</a><a class="btn btn-ghost" href="#solutions">Browse all solutions</a></div>`;
-        } else {
-          b+=`<ul class="endings">`+s.c.map((c,i)=>`<li><button class="ending" data-i="${i}"><span class="ghost">…</span>${esc(c[0])}</button></li>`).join('')+`</ul>`;
-          if(s.id==='print') b+=`<a class="deeper" href="#start-here-print">Or see where we’d start with printing</a>`;
-        }
-      } else {
-        const [t,ok,mk,rf]=s.c[st.comp]; const o=ok&&OFF[ok]; const m=mk&&MOD[mk];
-        b+=`<button class="back" data-act="list">${BACK} Pick a different ending</button>`;
-        b+=`<h3 id="ch-h" class="sentence" tabindex="-1"><span class="muted-stem">${esc(s.stem)}</span> ${esc(t)}.</h3>`;
-        if(rf) b+=`<div class="reframe"><p class="reframe-label">A useful way to think about it</p><p>${esc(rf)}</p></div>`;
-        b+=`<div class="result-actions">`;
-        if(o) b+=`<a class="btn btn-solid" ${linkAttrs(o)}>${esc(o.cta||((o.ext?'Go to ':'See ')+o.n))}${o.ext?' '+EXT:''}</a>`;
-        b+=`<a class="btn ${o?'btn-ghost':'btn-solid'}" href="#contact">Talk it through with SumnerOne</a></div>`;
-        if(o&&o.ext) b+=`<p class="offsite-note">Opens ${esc(o.ext)} in a new tab</p>`;
-        if(s.id==='print') b+=`<a class="deeper" href="#start-here-print">See where we’d start with printing</a>`;
-        if(m) b+=`<a class="deeper" ${linkAttrs(m)}>How we think about this: ${esc(m.n)}</a>`;
-      }
-      root.innerHTML=`<div class="chooser-open"><section class="chooser-main" style="view-transition-name:sc-${s.id}" aria-labelledby="ch-h">${b}</section>${othersHTML(s)}</div>`;
-    }
+    inner.dataset.view=st.j?'open':'grid';
+    root.innerHTML=`<div class="shm-shell${st.j?' selected':''}">${menuHTML()}<div class="shm-panel" id="shm-panel">${panelHTML()}</div></div>`+
+      `<div class="shm-foot"><p>Already know what you need? Go straight to it.</p><div>${a(["portfolio","Explore print solutions"],"shm-link")}${a(["support","Need service or supplies?"],"shm-link")}${a(["contact","Talk to us"],"shm-link")}</div></div>`;
     rendering=false;
-    startCycle();
+    if(focus==='heading'){const hd=document.getElementById('ch-h'); if(hd) hd.focus({preventScroll:!narrow.matches}); if(narrow.matches){const sh=root.querySelector('.shm-shell'); if(sh) sh.scrollIntoView({block:'start'});}}
+    else if(focus) {const b=root.querySelector(focus); if(b) b.focus({preventScroll:true});}
   }
-  function go(next,focus){
-    const apply=()=>{
-      Object.assign(st,next); render();
-      if(!narrow.matches) panel.scrollTop=0;
-      if(focus){const h=document.getElementById('ch-h'); if(h) h.focus({preventScroll:!narrow.matches}); const mn=root.querySelector('.chooser-main'); if(mn&&narrow.matches) mn.scrollIntoView({block:'start'});}
-    };
-    if(document.startViewTransition&&!reduced.matches&&!narrow.matches) document.startViewTransition(apply); else apply();
-  }
-
-  /* cards finish their own sentence, one at a time */
-  let timer=null,spot=0,hoverId=null,active=false; const sub={};
-  const cycleIds=STEMS.filter(s=>s.c).map(s=>s.id);
-  function setTail(card,text,on){
-    const t=card.querySelector('.tail'); if(!t) return;
-    clearTimeout(card._tailT);
-    card.dataset.want=text;
-    card.classList.toggle('speaking',on);
-    t.classList.add('fade');
-    card._tailT=setTimeout(()=>{t.textContent=text;t.classList.remove('fade');},160);
-  }
-  function tick(){
-    const id=hoverId||cycleIds[spot++%cycleIds.length]; const s=byId(id);
-    sub[id]=((sub[id]??-1)+1)%s.c.length;
-    root.querySelectorAll('.stem-card[data-want]').forEach(c=>{if(c.dataset.stem!==id && c.dataset.want!=='…') setTail(c,'…',false);});
-    const card=root.querySelector(`.stem-card[data-stem="${id}"]`);
-    if(card) setTail(card,' '+s.c[sub[id]][0],true);
-  }
-  function stopCycle(){clearInterval(timer);timer=null;}
-  function startCycle(){
-    stopCycle();
-    if(!active||st.view!=='grid'||narrow.matches||reduced.matches) return;
-    tick(); timer=setInterval(tick,2300);
+  function pick(opt){
+    st.opt=opt; const j=byId(st.j);
+    root.querySelectorAll('.shm-choice').forEach(c=>c.setAttribute('aria-pressed',String(c.dataset.o===opt)));
+    const box=root.querySelector('.shm-answer'); box.innerHTML=answerHTML(j);
+    if(narrow.matches) box.scrollIntoView({block:'nearest'});
   }
   root.addEventListener('click',e=>{
     const b=e.target.closest('button'); if(!b) return;
-    if(b.dataset.act==='grid') return go({view:'grid',stem:null,comp:null});
-    if(b.dataset.act==='list') return go({comp:null},true);
-    if(b.dataset.i!==undefined) return go({comp:Number(b.dataset.i)},true);
-    if(b.dataset.stem) return go({view:'open',stem:b.dataset.stem,comp:null},true);
+    if(b.dataset.act==='menu'){const prev=st.j; st.j=null; st.opt=null; render(`.shm-journey[data-j="${prev}"]`); return;}
+    if(b.dataset.j){ if(st.j!==b.dataset.j){st.j=b.dataset.j; st.opt=null;} render('heading'); return;}
+    if(b.dataset.o) pick(b.dataset.o);
   });
-  root.addEventListener('mouseover',e=>{
-    if(st.view!=='grid'||!timer) return;
-    const card=e.target.closest('.stem-card');
-    const id=card&&cycleIds.includes(card.dataset.stem)?card.dataset.stem:null;
-    if(id&&id!==hoverId){hoverId=id;stopCycle();tick();timer=setInterval(tick,1500);}
-  });
-  root.addEventListener('mouseout',e=>{
-    if(!hoverId) return;
-    const to=e.relatedTarget&&e.relatedTarget.closest&&e.relatedTarget.closest('.stem-card');
-    if(!to||to.dataset.stem!==hoverId){hoverId=null;startCycle();}
-  });
-  narrow.addEventListener('change',render);
   render();
   return {
     get rendering(){return rendering;},
-    get current(){return st.view==='open'?{stem:st.stem,comp:st.comp}:null;},
-    start(){active=true;startCycle();},
-    stop(){active=false;stopCycle();},
-    select(id){ if(id) go({view:'open',stem:id,comp:null},true); else go({view:'grid',stem:null,comp:null}); },
-    back(){ if(st.view==='grid') return false; if(st.comp!==null) go({comp:null},true); else go({view:'grid',stem:null,comp:null}); return true; }
+    get current(){return st.j?{stem:st.j,comp:st.opt}:null;},
+    start(){}, stop(){},
+    select(id){ st.j=id&&byId(id)?id:null; st.opt=null; render(st.j?'heading':null); },
+    back(){ if(!narrow.matches||!st.j) return false; const prev=st.j; st.j=null; st.opt=null; render(`.shm-journey[data-j="${prev}"]`); return true; }
   };
 })();
 </script>
