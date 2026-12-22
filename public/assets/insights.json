@@ -10,6 +10,16 @@
         "label": "Talk with a production specialist",
         "href": "#contact"
       }
+    },
+    "mailing": {
+      "eyebrow": "Mailing insights",
+      "subtitle": "Five questions worth asking before you invest.",
+      "cta": {
+        "heading": "Let’s talk about your mail operation.",
+        "text": "Bring us your typical mailings, delivery challenges and the work that takes too much time. We’ll help you evaluate what fits.",
+        "label": "Talk about your mail operation",
+        "href": "#contact"
+      }
     }
   },
   "topics": {
@@ -442,6 +452,409 @@
         {
           "q": "How do I evaluate true cost of ownership?",
           "a": "Compare ink, paper and service with what you spend on outsourced prints and couriers. Quick local printing during project deadlines often saves more time than money."
+        }
+      ],
+      "evidence": [],
+      "stories": []
+    },
+    "mail-folder-inserters": {
+      "page": "mailing",
+      "live": false,
+      "status": "pending-review: DS-MAIL-001; specialist and editorial approval required",
+      "title": "Folder inserters",
+      "about": "folder inserters",
+      "questions": [
+        {
+          "q": "When does a folder inserter make financial sense?",
+          "a": "Look at recurring mailing volumes, peak workloads and the staff time spent folding, assembling and sealing envelopes. A monthly volume alone won't tell you whether automation is worthwhile. Include equipment, supplies, setup, maintenance and rework when comparing costs."
+        },
+        {
+          "q": "Can we handle different numbers of pages per recipient?",
+          "a": "Some systems can read document markings and assemble variable-page jobs. Check which document-reading options are compatible with your print workflow, then test a representative mailing with varying page counts and inserts."
+        },
+        {
+          "q": "How can we reduce the risk of incorrect inserts?",
+          "a": "Look at barcode, OMR or camera-based checks and how the machine handles exceptions. The right approach depends on the documents and configuration. A verification feature does not eliminate the need for a controlled workflow."
+        },
+        {
+          "q": "What if our envelopes and inserts vary?",
+          "a": "Bring the envelope sizes, paper weights, folds and inserts you actually use. Test the most difficult combinations, including how much operator time it takes to switch from one job to another."
+        },
+        {
+          "q": "What should we test before buying?",
+          "a": "Run a representative mailing, not just a demonstration job. Check completed envelopes, sustained throughput, operator setup time and what happens when a piece is rejected. The right choice should fit your real workload, not just the advertised speed."
+        }
+      ],
+      "evidence": [],
+      "stories": []
+    },
+    "mail-postage-meters": {
+      "page": "mailing",
+      "live": false,
+      "status": "pending-review: DS-MAIL-002; specialist and editorial approval required",
+      "title": "Postage meters",
+      "about": "postage meters",
+      "questions": [
+        {
+          "q": "When does a postage meter make sense?",
+          "a": "Look at how often you send mail, how much time staff spend weighing and applying postage, and how you track spending. Occasional mail may not justify a dedicated system."
+        },
+        {
+          "q": "How much capacity do we really need?",
+          "a": "Count typical and peak pieces, envelope sizes and weight changes. A faster feed may help with batches, but weighing, sorting and operator setup can determine the actual time saved."
+        },
+        {
+          "q": "Can we see what each department spends?",
+          "a": "Ask how the system assigns postage to accounts or departments, what reports it produces and how those reports fit your accounting process. Confirm any account or reporting limits."
+        },
+        {
+          "q": "What about packages as well as letters?",
+          "a": "Compare your letter and parcel volumes separately. Parcel shipping may need different rate, label and carrier tools; check how they work alongside the meter."
+        },
+        {
+          "q": "What costs should we compare?",
+          "a": "Ask for the full cost of equipment, postage funding, ink, labels, software, service and agreement terms. Compare eligible postage options for representative mail rather than assuming a universal discount."
+        }
+      ],
+      "evidence": [],
+      "stories": []
+    },
+    "mail-high-speed-folding": {
+      "page": "mailing",
+      "live": false,
+      "status": "pending-review: DS-MAIL-003; specialist and editorial approval required",
+      "title": "High-speed folding",
+      "about": "high-speed folders",
+      "questions": [
+        {
+          "q": "When is a dedicated folder worth considering?",
+          "a": "Look for recurring letters, brochures or inserts that take substantial time to fold by hand or tie up other equipment. Compare setup and handling time as well as volume."
+        },
+        {
+          "q": "Which folds and paper types do we need?",
+          "a": "List the actual fold patterns, sheet sizes, paper weights and coatings you use. Test difficult stocks, including printed sheets that may crack or mark when folded."
+        },
+        {
+          "q": "Should folding be separate from inserting or printing?",
+          "a": "A standalone folder can serve multiple workflows; integrated folding may reduce handling for suitable jobs. Compare how jobs reach the folder and what happens after folding."
+        },
+        {
+          "q": "How do we know it will keep up?",
+          "a": "Time a representative batch from setup to accepted folded pieces, including feeding, adjustments and jams. Check whether the next step can handle the output."
+        },
+        {
+          "q": "What should we test before investing?",
+          "a": "Bring your most common and most troublesome jobs. Check fold position, alignment, surface damage, changeover time and whether operators can repeat the setup."
+        }
+      ],
+      "evidence": [],
+      "stories": []
+    },
+    "mail-pressure-sealing": {
+      "page": "mailing",
+      "live": false,
+      "status": "pending-review: DS-MAIL-004; specialist and editorial approval required",
+      "title": "Pressure sealing",
+      "about": "pressure sealing",
+      "questions": [
+        {
+          "q": "When is pressure sealing a good alternative to envelopes?",
+          "a": "Consider recurring single-sheet forms that can be designed as a self-mailer, such as certain payroll or tax documents. Multi-page packets and varied inserts may still need envelopes."
+        },
+        {
+          "q": "Can we use our existing forms and printer?",
+          "a": "Pressure sealing depends on compatible form stock, layout, fold pattern and print equipment. Test the actual form and printer rather than assuming ordinary paper will work."
+        },
+        {
+          "q": "How should we evaluate confidentiality?",
+          "a": "Check what is visible through the finished piece, how the seal holds and how rejected forms are handled. The form and workflow need to meet your organization’s information-handling requirements."
+        },
+        {
+          "q": "What happens when a form feeds or seals incorrectly?",
+          "a": "Ask how operators detect incomplete seals, double feeds and other exceptions. Plan how rejected pieces are isolated, checked and reprocessed before mailing."
+        },
+        {
+          "q": "How do we compare the costs?",
+          "a": "Include special form stock, printing, sealing equipment, operator time, postage and rejects. Compare an actual job with your current envelope-based process."
+        }
+      ],
+      "evidence": [],
+      "stories": []
+    },
+    "mail-production-mail": {
+      "page": "mailing",
+      "live": false,
+      "status": "pending-review: DS-MAIL-005; specialist and editorial approval required",
+      "title": "Production mail systems",
+      "about": "production mail systems",
+      "questions": [
+        {
+          "q": "When does a production mail system make sense?",
+          "a": "Look at recurring high-volume jobs, tight dispatch windows and the number of manual handoffs. If the same bottleneck regularly puts deadlines at risk, an integrated workflow may be worth evaluating."
+        },
+        {
+          "q": "Where is the real bottleneck?",
+          "a": "Follow a representative job from file preparation through printing, addressing, insertion, verification and dispatch. The slowest or least reliable step may matter more than the fastest machine."
+        },
+        {
+          "q": "Can we keep the equipment we already have?",
+          "a": "Identify existing presses, inserters, addressing equipment and software, then review their interfaces and handoffs. A phased improvement may make more sense than replacing everything."
+        },
+        {
+          "q": "How do we manage exceptions and restarts?",
+          "a": "Ask how work is identified, rejects are reconciled and interrupted jobs are resumed without unwanted duplicates or omissions. Test the process with representative non-sensitive files."
+        },
+        {
+          "q": "What should a production trial measure?",
+          "a": "Measure accepted mail pieces, elapsed time, changeovers, operator effort, rework and dispatch readiness. Include a realistic peak job and a recovery scenario, not just a rated-speed demonstration."
+        }
+      ],
+      "evidence": [],
+      "stories": []
+    },
+    "mail-addressing-tabbing": {
+      "page": "mailing",
+      "live": false,
+      "status": "pending-review: DS-MAIL-006; specialist and editorial approval required",
+      "title": "Addressing and tabbing",
+      "about": "addressing and tabbing equipment",
+      "questions": [
+        {
+          "q": "When should we print addresses directly on mail pieces?",
+          "a": "Consider jobs where labels add handling or where addresses, barcodes or personalization need to be placed on the piece itself. Compare actual substrates, quantities and file workflow."
+        },
+        {
+          "q": "How do we choose an ink or marking method?",
+          "a": "Test readability, adhesion, drying or curing and resistance to handling on the stocks you use. Coated and uncoated pieces may behave differently."
+        },
+        {
+          "q": "When does automated tabbing make sense?",
+          "a": "Look at recurring folded self-mailers or booklets that need closure before mailing. Check the piece design and applicable postal preparation requirements before choosing a tabbing setup."
+        },
+        {
+          "q": "Can these steps keep pace with our print operation?",
+          "a": "Test feeding, registration, changeovers, marking or tab placement and downstream handling. Addressing and tabbing may need different equipment or speeds."
+        },
+        {
+          "q": "What should we bring to a demonstration?",
+          "a": "Bring actual folded pieces, envelopes or stocks and synthetic address files. Check placement, legibility, durability, tab adhesion and accepted output at representative speeds."
+        }
+      ],
+      "evidence": [],
+      "stories": []
+    },
+    "mail-communications-software": {
+      "page": "mailing",
+      "live": false,
+      "status": "pending-review: DS-MAIL-007; specialist and editorial approval required",
+      "title": "Customer communications software",
+      "about": "customer communications software",
+      "questions": [
+        {
+          "q": "When do we need communications software instead of templates?",
+          "a": "Look for repeatable statements, notices or customer letters that require data merging, version control, approvals or multiple delivery channels. Simple occasional jobs may need only a standard template."
+        },
+        {
+          "q": "Can it work with our existing business systems?",
+          "a": "Map where customer data comes from, what files are generated and how jobs enter print or digital delivery. Confirm supported interfaces and data formats for the specific software edition."
+        },
+        {
+          "q": "How do we keep personalized documents accurate?",
+          "a": "Agree on approved templates, data validation, proofs, exception handling and who can make changes. Test variable fields, missing values and representative edge cases before production."
+        },
+        {
+          "q": "Can we use the same content for print and digital delivery?",
+          "a": "Some workflows support multiple channels, but layout, consent, delivery requirements and tracking may differ. Confirm what your organization needs and which tools support it."
+        },
+        {
+          "q": "What does implementation really involve?",
+          "a": "Include licensing, data preparation, template migration, integration, testing, operator training and ongoing ownership. Start with one repeatable document type before expanding."
+        }
+      ],
+      "evidence": [],
+      "stories": []
+    },
+    "mail-address-quality": {
+      "page": "mailing",
+      "live": false,
+      "status": "pending-review: DS-MAIL-008; specialist and editorial approval required",
+      "title": "Address quality and presort",
+      "about": "address quality and postal presort",
+      "questions": [
+        {
+          "q": "Where should we start if mail keeps coming back?",
+          "a": "Review return reasons and where address data originates. Missing apartment numbers, outdated records and inconsistent formats may require different fixes; software cannot resolve every cause."
+        },
+        {
+          "q": "What is the difference between address cleansing and presort?",
+          "a": "Address cleansing helps standardize or identify problems in address records. Presort organizes eligible mail for postal preparation. Ask which capabilities your mailing needs and which are included."
+        },
+        {
+          "q": "Will it tell us when a customer has moved?",
+          "a": "Some address services can use authorized change-of-address data under specific conditions. Confirm access, permitted use, update process and how unresolved records are handled."
+        },
+        {
+          "q": "How do we evaluate postage savings?",
+          "a": "Compare current mailing costs with a representative prepared list and its eligible postal options. Include software, preparation, staff time and any third-party fees; savings depend on the mailing."
+        },
+        {
+          "q": "How do we prevent bad data from getting back into the system?",
+          "a": "Agree on who owns address corrections, how exceptions are reviewed and how approved changes return to the source system. Track returns over time rather than treating cleansing as a one-time fix."
+        }
+      ],
+      "evidence": [],
+      "stories": []
+    },
+    "mail-mail-integrity": {
+      "page": "mailing",
+      "live": false,
+      "status": "pending-review: DS-MAIL-009; specialist and editorial approval required",
+      "title": "Mail integrity",
+      "about": "mail integrity and verification",
+      "questions": [
+        {
+          "q": "When do we need more than a manual check?",
+          "a": "Consider the consequences of a missing page, duplicate document or wrong recipient, along with volume and variable page counts. Higher-risk jobs may warrant stronger automated checks and reconciliation."
+        },
+        {
+          "q": "What can barcodes and cameras actually verify?",
+          "a": "They can support specific checks when the equipment, markings and software are configured appropriately. Ask whether the system checks page identity, sequence, envelope identity or another defined condition."
+        },
+        {
+          "q": "What happens when a piece fails a check?",
+          "a": "Ask how the job stops or diverts a piece, how the operator identifies the issue and how the piece is reprocessed. A useful process reconciles rejects and completed pieces before release."
+        },
+        {
+          "q": "Can we add verification to our existing inserter?",
+          "a": "Compatibility depends on the inserter, camera or reader, document markings and software. Review the current setup and test the proposed checks before assuming an add-on will work."
+        },
+        {
+          "q": "What evidence should we retain?",
+          "a": "Agree with the responsible teams on which job records, exceptions and reconciliation evidence are needed, who can access them and how long they are kept. Verification alone does not establish compliance."
+        }
+      ],
+      "evidence": [],
+      "stories": []
+    },
+    "mail-inbound-digitization": {
+      "page": "mailing",
+      "live": false,
+      "status": "pending-review: DS-MAIL-010; specialist and editorial approval required",
+      "title": "Inbound mail digitization",
+      "about": "inbound mail digitization",
+      "questions": [
+        {
+          "q": "Which incoming mail should we digitize?",
+          "a": "Start with recurring documents that need to reach people quickly, such as invoices or routine correspondence. Identify originals, restricted mail and items that should follow a separate handling process."
+        },
+        {
+          "q": "Do we need a letter opener, a scanner or a digital mailroom workflow?",
+          "a": "Look at where time is spent: opening, preparing, scanning, indexing or delivering documents. These are different tasks; choose the tools that solve the actual bottleneck."
+        },
+        {
+          "q": "How will documents reach the right person?",
+          "a": "Define routing rules, responsibility for ambiguous items and how people acknowledge or retrieve documents. Check integrations and access requirements with your existing systems."
+        },
+        {
+          "q": "What should happen to the original paper?",
+          "a": "Agree with records and compliance owners on retention, return, secure storage or authorized disposal. Some documents and physical items cannot simply be replaced by a scan."
+        },
+        {
+          "q": "How should we test the new workflow?",
+          "a": "Follow a representative batch from receipt through opening, image review, indexing and delivery. Include unusual envelopes, poor-quality documents and misrouted items; measure time and exceptions."
+        }
+      ],
+      "evidence": [],
+      "stories": []
+    },
+    "mail-parcel-shipping": {
+      "page": "mailing",
+      "live": false,
+      "status": "pending-review: DS-MAIL-011; specialist and editorial approval required",
+      "title": "Parcel shipping",
+      "about": "parcel shipping tools",
+      "questions": [
+        {
+          "q": "When is shipping software worth using?",
+          "a": "Look at parcel volume, time spent preparing labels, number of carriers and how often staff compare services. A simple process may suit occasional shipments; frequent shipping may justify more tools."
+        },
+        {
+          "q": "Can we compare our carrier rates in one place?",
+          "a": "Ask which carriers, services and account types the software supports. Check whether it can use your negotiated rates and show relevant fees, rather than assuming every rate is available."
+        },
+        {
+          "q": "What equipment do we need at the shipping desk?",
+          "a": "Review your package sizes, weighing, label printing, address entry and any dimension requirements. Confirm compatibility with existing scales, printers and software."
+        },
+        {
+          "q": "How do we keep track of shipments and costs?",
+          "a": "Decide which tracking, department, customer or reference details need to be captured. Check reporting and how exceptions, returns and carrier adjustments are handled."
+        },
+        {
+          "q": "How do we compare the actual cost of shipping?",
+          "a": "Use representative parcels and service needs, including delivery timing, dimensions, surcharges and staff time. Compare total cost, not just the displayed base rate."
+        }
+      ],
+      "evidence": [],
+      "stories": []
+    },
+    "mail-package-tracking": {
+      "page": "mailing",
+      "live": false,
+      "status": "pending-review: DS-MAIL-012; specialist and editorial approval required",
+      "title": "Package tracking",
+      "about": "inbound package tracking",
+      "questions": [
+        {
+          "q": "When do we need more than a delivery log?",
+          "a": "Look at daily deliveries, number of destinations, time spent answering questions and the frequency of missing or disputed items. A shared log may suffice for a small, simple operation."
+        },
+        {
+          "q": "What does tracking actually tell us?",
+          "a": "Decide which events matter: receipt, assignment, internal transfer, pickup or delivery. The record is only as complete as the events captured, so plan who records each handoff."
+        },
+        {
+          "q": "How do we handle packages with unclear recipients?",
+          "a": "Set a process for incomplete labels, unfamiliar names, refusals and unclaimed items. Check whether the workflow lets staff correct assignments and record exceptions."
+        },
+        {
+          "q": "Can it work across departments or locations?",
+          "a": "Review delivery points, recipient directories, notifications, access and reporting. Confirm supported integrations and how mobile or shared devices fit your operation."
+        },
+        {
+          "q": "What should we measure during a trial?",
+          "a": "Follow a representative group of deliveries from receipt to handoff. Measure staff time, missing information, recipient inquiries and unresolved items; test exceptions rather than just normal deliveries."
+        }
+      ],
+      "evidence": [],
+      "stories": []
+    },
+    "mail-smart-lockers": {
+      "page": "mailing",
+      "live": false,
+      "status": "pending-review: DS-MAIL-013; specialist and editorial approval required",
+      "title": "Smart lockers",
+      "about": "smart lockers",
+      "questions": [
+        {
+          "q": "When do smart lockers make sense?",
+          "a": "Look at package volume, staffed pickup hours, recipient wait times and the time spent handing out items. Lockers are most useful when the pickup process itself is a recurring problem."
+        },
+        {
+          "q": "How many compartments and what sizes do we need?",
+          "a": "Review the sizes and arrival patterns of actual items, how long recipients take to collect them and peak demand. Plan for oversize items and full lockers."
+        },
+        {
+          "q": "Where should lockers be installed?",
+          "a": "Consider recipient access, accessibility, space, power, connectivity and whether the environment is indoor or outdoor. Confirm site requirements and any restrictions before selecting a configuration."
+        },
+        {
+          "q": "How will recipients know and collect their items?",
+          "a": "Ask how items are assigned, notifications and pickup credentials are handled and staff resolve access problems. Check the workflow for visitors, shared accounts or unclaimed items."
+        },
+        {
+          "q": "What should we compare before buying?",
+          "a": "Include equipment, installation, software, ongoing support, staff time and exception handling. Test a representative pickup cycle and compare it with improving your existing staffed process."
         }
       ],
       "evidence": [],
